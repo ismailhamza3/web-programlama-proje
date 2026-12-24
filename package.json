@@ -1,0 +1,43 @@
+{
+  "name": "nova-store",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "NOVA Donanım - Nuxt 3 e-ticaret ön yüz projesi (eğitim amaçlı)",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c blue,green \"npm run api\" \"npm run dev:web\"",
+    "api": "tsx server-api/index.ts",
+    "dev:all": "npm run dev",
+    "seed": "tsx server-api/scripts/generate-data.ts",
+    "build": "concurrently -k -s command-build -n api,build \"npm run api\" \"nuxt build\"",
+    "generate": "concurrently -k -s command-generate -n api,generate \"npm run api\" \"nuxt generate\"",
+    "preview": "nuxt preview",
+    "start": "concurrently -k -n api,web \"npm run api\" \"node .output/server/index.mjs\"",
+    "typecheck": "nuxt typecheck",
+    "postinstall": "nuxt prepare",
+    "dev:web": "nuxt dev",
+    "seed:firebase": "tsx server-api/scripts/seed-firebase.ts"
+  },
+  "dependencies": {
+    "@nuxtjs/tailwindcss": "^6.14.0",
+    "@pinia/nuxt": "^1.0.4",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "firebase": "^13.5.1",
+    "nuxt": "^3.21.11",
+    "pinia": "^4.1.1",
+    "vue": "^3.5.48"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "concurrently": "^10.1.0",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "vue-tsc": "^3.4.3"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}

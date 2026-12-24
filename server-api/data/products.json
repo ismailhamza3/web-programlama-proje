@@ -1,0 +1,3992 @@
+[
+  {
+    "id": "p001",
+    "slug": "aero-slim-14-dizustu-bilgisayar",
+    "name": "Aero Slim 14 Dizüstü Bilgisayar",
+    "categoryId": "c01",
+    "brandId": "b01",
+    "price": 25999,
+    "oldPrice": 30399,
+    "rating": 4.5,
+    "reviewCount": 74,
+    "stock": 8,
+    "hue": 212,
+    "shortDescription": "14\" 2.8K OLED · 14 çekirdekli işlemci",
+    "description": "Aero Slim 14 Dizüstü Bilgisayar, 14\" 2.8k oled ve 14 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "14\" 2.8K OLED",
+      "İşlemci": "14 çekirdekli işlemci",
+      "Bellek": "16 GB",
+      "Depolama": "256 GB SSD",
+      "Ağırlık": "1.5 kg",
+      "Pil": "59 Wh"
+    },
+    "tags": [
+      "Dizüstü Bilgisayar",
+      "Aero"
+    ],
+    "isNew": false,
+    "campaignId": "k03",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p002",
+    "slug": "pulse-slim-15-dizustu-bilgisayar",
+    "name": "Pulse Slim 15 Dizüstü Bilgisayar",
+    "categoryId": "c01",
+    "brandId": "b02",
+    "price": 30299,
+    "oldPrice": 36599,
+    "rating": 4.9,
+    "reviewCount": 208,
+    "stock": 37,
+    "hue": 200,
+    "shortDescription": "15\" 2.8K OLED · 6 çekirdekli işlemci",
+    "description": "Pulse Slim 15 Dizüstü Bilgisayar, 15\" 2.8k oled ve 6 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "15\" 2.8K OLED",
+      "İşlemci": "6 çekirdekli işlemci",
+      "Bellek": "16 GB",
+      "Depolama": "512 GB SSD",
+      "Ağırlık": "1.4 kg",
+      "Pil": "72 Wh"
+    },
+    "tags": [
+      "Dizüstü Bilgisayar",
+      "Pulse"
+    ],
+    "isNew": false,
+    "campaignId": "k03",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p003",
+    "slug": "vertex-book-16-dizustu-bilgisayar",
+    "name": "Vertex Book 16 Dizüstü Bilgisayar",
+    "categoryId": "c01",
+    "brandId": "b03",
+    "price": 32599,
+    "oldPrice": 38099,
+    "rating": 4.5,
+    "reviewCount": 429,
+    "stock": 19,
+    "hue": 203,
+    "shortDescription": "16\" 2.8K OLED · 6 çekirdekli işlemci",
+    "description": "Vertex Book 16 Dizüstü Bilgisayar, 16\" 2.8k oled ve 6 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "16\" 2.8K OLED",
+      "İşlemci": "6 çekirdekli işlemci",
+      "Bellek": "16 GB",
+      "Depolama": "2 TB SSD",
+      "Ağırlık": "1.4 kg",
+      "Pil": "74 Wh"
+    },
+    "tags": [
+      "Dizüstü Bilgisayar",
+      "Vertex"
+    ],
+    "isNew": true,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p004",
+    "slug": "lumen-air-13-dizustu-bilgisayar",
+    "name": "Lumen Air 13 Dizüstü Bilgisayar",
+    "categoryId": "c01",
+    "brandId": "b04",
+    "price": 28899,
+    "oldPrice": null,
+    "rating": 4.8,
+    "reviewCount": 169,
+    "stock": 54,
+    "hue": 200,
+    "shortDescription": "13\" FHD IPS · 12 çekirdekli işlemci",
+    "description": "Lumen Air 13 Dizüstü Bilgisayar, 13\" fhd ips ve 12 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "13\" FHD IPS",
+      "İşlemci": "12 çekirdekli işlemci",
+      "Bellek": "16 GB",
+      "Depolama": "256 GB SSD",
+      "Ağırlık": "1.7 kg",
+      "Pil": "48 Wh"
+    },
+    "tags": [
+      "Dizüstü Bilgisayar",
+      "Lumen"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p005",
+    "slug": "orbit-work-15-dizustu-bilgisayar",
+    "name": "Orbit Work 15 Dizüstü Bilgisayar",
+    "categoryId": "c01",
+    "brandId": "b05",
+    "price": 28499,
+    "oldPrice": 32199,
+    "rating": 4,
+    "reviewCount": 403,
+    "stock": 0,
+    "hue": 213,
+    "shortDescription": "15\" 2.8K OLED · 8 çekirdekli işlemci",
+    "description": "Orbit Work 15 Dizüstü Bilgisayar, 15\" 2.8k oled ve 8 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "15\" 2.8K OLED",
+      "İşlemci": "8 çekirdekli işlemci",
+      "Bellek": "64 GB",
+      "Depolama": "1 TB SSD",
+      "Ağırlık": "1.7 kg",
+      "Pil": "72 Wh"
+    },
+    "tags": [
+      "Dizüstü Bilgisayar",
+      "Orbit"
+    ],
+    "isNew": true,
+    "campaignId": "k03",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p006",
+    "slug": "helix-studio-16-dizustu-bilgisayar",
+    "name": "Helix Studio 16 Dizüstü Bilgisayar",
+    "categoryId": "c01",
+    "brandId": "b06",
+    "price": 38399,
+    "oldPrice": 42999,
+    "rating": 4,
+    "reviewCount": 471,
+    "stock": 36,
+    "hue": 182,
+    "shortDescription": "16\" 2.8K OLED · 14 çekirdekli işlemci",
+    "description": "Helix Studio 16 Dizüstü Bilgisayar, 16\" 2.8k oled ve 14 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "16\" 2.8K OLED",
+      "İşlemci": "14 çekirdekli işlemci",
+      "Bellek": "16 GB",
+      "Depolama": "2 TB SSD",
+      "Ağırlık": "1.1 kg",
+      "Pil": "52 Wh"
+    },
+    "tags": [
+      "Dizüstü Bilgisayar",
+      "Helix"
+    ],
+    "isNew": false,
+    "campaignId": "k03",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p007",
+    "slug": "kryon-flex-14-dizustu-bilgisayar",
+    "name": "Kryon Flex 14 Dizüstü Bilgisayar",
+    "categoryId": "c01",
+    "brandId": "b07",
+    "price": 40799,
+    "oldPrice": 44199,
+    "rating": 4.5,
+    "reviewCount": 271,
+    "stock": 29,
+    "hue": 216,
+    "shortDescription": "14\" 2.8K OLED · 8 çekirdekli işlemci",
+    "description": "Kryon Flex 14 Dizüstü Bilgisayar, 14\" 2.8k oled ve 8 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "14\" 2.8K OLED",
+      "İşlemci": "8 çekirdekli işlemci",
+      "Bellek": "64 GB",
+      "Depolama": "512 GB SSD",
+      "Ağırlık": "1.6 kg",
+      "Pil": "43 Wh"
+    },
+    "tags": [
+      "Dizüstü Bilgisayar",
+      "Kryon"
+    ],
+    "isNew": true,
+    "campaignId": "k03",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p008",
+    "slug": "zenith-lite-15-dizustu-bilgisayar",
+    "name": "Zenith Lite 15 Dizüstü Bilgisayar",
+    "categoryId": "c01",
+    "brandId": "b08",
+    "price": 34599,
+    "oldPrice": 38699,
+    "rating": 3.9,
+    "reviewCount": 393,
+    "stock": 30,
+    "hue": 214,
+    "shortDescription": "15\" 2.8K OLED · 12 çekirdekli işlemci",
+    "description": "Zenith Lite 15 Dizüstü Bilgisayar, 15\" 2.8k oled ve 12 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "15\" 2.8K OLED",
+      "İşlemci": "12 çekirdekli işlemci",
+      "Bellek": "64 GB",
+      "Depolama": "256 GB SSD",
+      "Ağırlık": "1.3 kg",
+      "Pil": "62 Wh"
+    },
+    "tags": [
+      "Dizüstü Bilgisayar",
+      "Zenith"
+    ],
+    "isNew": false,
+    "campaignId": "k03",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p009",
+    "slug": "aero-pro-14-dizustu-bilgisayar",
+    "name": "Aero Pro 14 Dizüstü Bilgisayar",
+    "categoryId": "c01",
+    "brandId": "b01",
+    "price": 47499,
+    "oldPrice": 55799,
+    "rating": 3.9,
+    "reviewCount": 272,
+    "stock": 29,
+    "hue": 189,
+    "shortDescription": "14\" 2.8K OLED · 10 çekirdekli işlemci",
+    "description": "Aero Pro 14 Dizüstü Bilgisayar, 14\" 2.8k oled ve 10 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "14\" 2.8K OLED",
+      "İşlemci": "10 çekirdekli işlemci",
+      "Bellek": "16 GB",
+      "Depolama": "512 GB SSD",
+      "Ağırlık": "1.4 kg",
+      "Pil": "62 Wh"
+    },
+    "tags": [
+      "Dizüstü Bilgisayar",
+      "Aero"
+    ],
+    "isNew": false,
+    "campaignId": "k03",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p010",
+    "slug": "pulse-edge-15-dizustu-bilgisayar",
+    "name": "Pulse Edge 15 Dizüstü Bilgisayar",
+    "categoryId": "c01",
+    "brandId": "b02",
+    "price": 42299,
+    "oldPrice": 52699,
+    "rating": 4.7,
+    "reviewCount": 160,
+    "stock": 48,
+    "hue": 191,
+    "shortDescription": "15\" FHD IPS · 10 çekirdekli işlemci",
+    "description": "Pulse Edge 15 Dizüstü Bilgisayar, 15\" fhd ips ve 10 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "15\" FHD IPS",
+      "İşlemci": "10 çekirdekli işlemci",
+      "Bellek": "32 GB",
+      "Depolama": "2 TB SSD",
+      "Ağırlık": "1.6 kg",
+      "Pil": "47 Wh"
+    },
+    "tags": [
+      "Dizüstü Bilgisayar",
+      "Pulse"
+    ],
+    "isNew": false,
+    "campaignId": "k03",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p011",
+    "slug": "vertex-core-14-dizustu-bilgisayar",
+    "name": "Vertex Core 14 Dizüstü Bilgisayar",
+    "categoryId": "c01",
+    "brandId": "b03",
+    "price": 47299,
+    "oldPrice": null,
+    "rating": 4.5,
+    "reviewCount": 139,
+    "stock": 35,
+    "hue": 183,
+    "shortDescription": "14\" FHD IPS · 12 çekirdekli işlemci",
+    "description": "Vertex Core 14 Dizüstü Bilgisayar, 14\" fhd ips ve 12 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "14\" FHD IPS",
+      "İşlemci": "12 çekirdekli işlemci",
+      "Bellek": "16 GB",
+      "Depolama": "512 GB SSD",
+      "Ağırlık": "1.7 kg",
+      "Pil": "43 Wh"
+    },
+    "tags": [
+      "Dizüstü Bilgisayar",
+      "Vertex"
+    ],
+    "isNew": true,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p012",
+    "slug": "lumen-zen-16-dizustu-bilgisayar",
+    "name": "Lumen Zen 16 Dizüstü Bilgisayar",
+    "categoryId": "c01",
+    "brandId": "b04",
+    "price": 53899,
+    "oldPrice": null,
+    "rating": 4.1,
+    "reviewCount": 215,
+    "stock": 34,
+    "hue": 211,
+    "shortDescription": "16\" FHD IPS · 12 çekirdekli işlemci",
+    "description": "Lumen Zen 16 Dizüstü Bilgisayar, 16\" fhd ips ve 12 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "16\" FHD IPS",
+      "İşlemci": "12 çekirdekli işlemci",
+      "Bellek": "16 GB",
+      "Depolama": "256 GB SSD",
+      "Ağırlık": "1.5 kg",
+      "Pil": "46 Wh"
+    },
+    "tags": [
+      "Dizüstü Bilgisayar",
+      "Lumen"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p013",
+    "slug": "pulse-strike-15-oyun-dizustu",
+    "name": "Pulse Strike 15 Oyun Dizüstü",
+    "categoryId": "c02",
+    "brandId": "b02",
+    "price": 56399,
+    "oldPrice": 61199,
+    "rating": 3.8,
+    "reviewCount": 35,
+    "stock": 28,
+    "hue": 347,
+    "shortDescription": "15\" QHD+ 240Hz · 14 çekirdekli işlemci",
+    "description": "Pulse Strike 15 Oyun Dizüstü, 15\" qhd+ 240hz ve 14 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "15\" QHD+ 240Hz",
+      "İşlemci": "14 çekirdekli işlemci",
+      "Ekran Kartı": "16 GB GDDR6X",
+      "Bellek": "16 GB",
+      "Depolama": "2 TB SSD",
+      "Soğutma": "Buhar odacıklı"
+    },
+    "tags": [
+      "Oyun Dizüstü",
+      "Pulse"
+    ],
+    "isNew": false,
+    "campaignId": "k02",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p014",
+    "slug": "vertex-strike-17-oyun-dizustu",
+    "name": "Vertex Strike 17 Oyun Dizüstü",
+    "categoryId": "c02",
+    "brandId": "b03",
+    "price": 56899,
+    "oldPrice": null,
+    "rating": 4.8,
+    "reviewCount": 160,
+    "stock": 4,
+    "hue": 346,
+    "shortDescription": "17\" QHD 165Hz · 14 çekirdekli işlemci",
+    "description": "Vertex Strike 17 Oyun Dizüstü, 17\" qhd 165hz ve 14 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "17\" QHD 165Hz",
+      "İşlemci": "14 çekirdekli işlemci",
+      "Ekran Kartı": "12 GB GDDR6",
+      "Bellek": "64 GB",
+      "Depolama": "512 GB SSD",
+      "Soğutma": "Üç fanlı + sıvı metal"
+    },
+    "tags": [
+      "Oyun Dizüstü",
+      "Vertex"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p015",
+    "slug": "lumen-blaze-16-oyun-dizustu",
+    "name": "Lumen Blaze 16 Oyun Dizüstü",
+    "categoryId": "c02",
+    "brandId": "b04",
+    "price": 51599,
+    "oldPrice": 63999,
+    "rating": 4.9,
+    "reviewCount": 414,
+    "stock": 53,
+    "hue": 339,
+    "shortDescription": "16\" FHD 144Hz · 14 çekirdekli işlemci",
+    "description": "Lumen Blaze 16 Oyun Dizüstü, 16\" fhd 144hz ve 14 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "16\" FHD 144Hz",
+      "İşlemci": "14 çekirdekli işlemci",
+      "Ekran Kartı": "16 GB GDDR6X",
+      "Bellek": "16 GB",
+      "Depolama": "2 TB SSD",
+      "Soğutma": "Çift fanlı"
+    },
+    "tags": [
+      "Oyun Dizüstü",
+      "Lumen"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p016",
+    "slug": "orbit-titan-18-oyun-dizustu",
+    "name": "Orbit Titan 18 Oyun Dizüstü",
+    "categoryId": "c02",
+    "brandId": "b05",
+    "price": 64399,
+    "oldPrice": 80799,
+    "rating": 3.7,
+    "reviewCount": 284,
+    "stock": 46,
+    "hue": 341,
+    "shortDescription": "18\" QHD 165Hz · 12 çekirdekli işlemci",
+    "description": "Orbit Titan 18 Oyun Dizüstü, 18\" qhd 165hz ve 12 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "18\" QHD 165Hz",
+      "İşlemci": "12 çekirdekli işlemci",
+      "Ekran Kartı": "8 GB GDDR6",
+      "Bellek": "16 GB",
+      "Depolama": "512 GB SSD",
+      "Soğutma": "Üç fanlı + sıvı metal"
+    },
+    "tags": [
+      "Oyun Dizüstü",
+      "Orbit"
+    ],
+    "isNew": false,
+    "campaignId": "k02",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p017",
+    "slug": "helix-raptor-15-oyun-dizustu",
+    "name": "Helix Raptor 15 Oyun Dizüstü",
+    "categoryId": "c02",
+    "brandId": "b06",
+    "price": 79399,
+    "oldPrice": 87699,
+    "rating": 3.6,
+    "reviewCount": 211,
+    "stock": 19,
+    "hue": 371,
+    "shortDescription": "15\" FHD 144Hz · 10 çekirdekli işlemci",
+    "description": "Helix Raptor 15 Oyun Dizüstü, 15\" fhd 144hz ve 10 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "15\" FHD 144Hz",
+      "İşlemci": "10 çekirdekli işlemci",
+      "Ekran Kartı": "8 GB GDDR6",
+      "Bellek": "64 GB",
+      "Depolama": "512 GB SSD",
+      "Soğutma": "Çift fanlı"
+    },
+    "tags": [
+      "Oyun Dizüstü",
+      "Helix"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p018",
+    "slug": "kryon-fury-16-oyun-dizustu",
+    "name": "Kryon Fury 16 Oyun Dizüstü",
+    "categoryId": "c02",
+    "brandId": "b07",
+    "price": 81099,
+    "oldPrice": 88199,
+    "rating": 3.6,
+    "reviewCount": 84,
+    "stock": 54,
+    "hue": 370,
+    "shortDescription": "16\" FHD 144Hz · 10 çekirdekli işlemci",
+    "description": "Kryon Fury 16 Oyun Dizüstü, 16\" fhd 144hz ve 10 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "16\" FHD 144Hz",
+      "İşlemci": "10 çekirdekli işlemci",
+      "Ekran Kartı": "16 GB GDDR6X",
+      "Bellek": "16 GB",
+      "Depolama": "512 GB SSD",
+      "Soğutma": "Çift fanlı"
+    },
+    "tags": [
+      "Oyun Dizüstü",
+      "Kryon"
+    ],
+    "isNew": false,
+    "campaignId": "k02",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p019",
+    "slug": "zenith-viper-17-oyun-dizustu",
+    "name": "Zenith Viper 17 Oyun Dizüstü",
+    "categoryId": "c02",
+    "brandId": "b08",
+    "price": 72299,
+    "oldPrice": null,
+    "rating": 3.9,
+    "reviewCount": 142,
+    "stock": 20,
+    "hue": 340,
+    "shortDescription": "17\" FHD 144Hz · 12 çekirdekli işlemci",
+    "description": "Zenith Viper 17 Oyun Dizüstü, 17\" fhd 144hz ve 12 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "17\" FHD 144Hz",
+      "İşlemci": "12 çekirdekli işlemci",
+      "Ekran Kartı": "8 GB GDDR6",
+      "Bellek": "16 GB",
+      "Depolama": "512 GB SSD",
+      "Soğutma": "Buhar odacıklı"
+    },
+    "tags": [
+      "Oyun Dizüstü",
+      "Zenith"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p020",
+    "slug": "aero-apex-15-oyun-dizustu",
+    "name": "Aero Apex 15 Oyun Dizüstü",
+    "categoryId": "c02",
+    "brandId": "b01",
+    "price": 75899,
+    "oldPrice": 87599,
+    "rating": 4.3,
+    "reviewCount": 310,
+    "stock": 45,
+    "hue": 362,
+    "shortDescription": "15\" QHD+ 240Hz · 14 çekirdekli işlemci",
+    "description": "Aero Apex 15 Oyun Dizüstü, 15\" qhd+ 240hz ve 14 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "15\" QHD+ 240Hz",
+      "İşlemci": "14 çekirdekli işlemci",
+      "Ekran Kartı": "12 GB GDDR6",
+      "Bellek": "16 GB",
+      "Depolama": "512 GB SSD",
+      "Soğutma": "Üç fanlı + sıvı metal"
+    },
+    "tags": [
+      "Oyun Dizüstü",
+      "Aero"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p021",
+    "slug": "pulse-nitro-16-oyun-dizustu",
+    "name": "Pulse Nitro 16 Oyun Dizüstü",
+    "categoryId": "c02",
+    "brandId": "b02",
+    "price": 84599,
+    "oldPrice": 99199,
+    "rating": 4.6,
+    "reviewCount": 145,
+    "stock": 26,
+    "hue": 364,
+    "shortDescription": "16\" FHD 144Hz · 10 çekirdekli işlemci",
+    "description": "Pulse Nitro 16 Oyun Dizüstü, 16\" fhd 144hz ve 10 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "16\" FHD 144Hz",
+      "İşlemci": "10 çekirdekli işlemci",
+      "Ekran Kartı": "12 GB GDDR6",
+      "Bellek": "16 GB",
+      "Depolama": "512 GB SSD",
+      "Soğutma": "Çift fanlı"
+    },
+    "tags": [
+      "Oyun Dizüstü",
+      "Pulse"
+    ],
+    "isNew": false,
+    "campaignId": "k02",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p022",
+    "slug": "vertex-storm-15-oyun-dizustu",
+    "name": "Vertex Storm 15 Oyun Dizüstü",
+    "categoryId": "c02",
+    "brandId": "b03",
+    "price": 103999,
+    "oldPrice": 130799,
+    "rating": 4.2,
+    "reviewCount": 412,
+    "stock": 33,
+    "hue": 358,
+    "shortDescription": "15\" QHD 165Hz · 14 çekirdekli işlemci",
+    "description": "Vertex Storm 15 Oyun Dizüstü, 15\" qhd 165hz ve 14 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "15\" QHD 165Hz",
+      "İşlemci": "14 çekirdekli işlemci",
+      "Ekran Kartı": "8 GB GDDR6",
+      "Bellek": "16 GB",
+      "Depolama": "2 TB SSD",
+      "Soğutma": "Üç fanlı + sıvı metal"
+    },
+    "tags": [
+      "Oyun Dizüstü",
+      "Vertex"
+    ],
+    "isNew": false,
+    "campaignId": "k02",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p023",
+    "slug": "vertex-tower-x1-masaustu-bilgisayar",
+    "name": "Vertex Tower X1 Masaüstü Bilgisayar",
+    "categoryId": "c03",
+    "brandId": "b03",
+    "price": 17199,
+    "oldPrice": 18799,
+    "rating": 3.8,
+    "reviewCount": 415,
+    "stock": 20,
+    "hue": 248,
+    "shortDescription": "Orta kule · 12 çekirdekli işlemci",
+    "description": "Vertex Tower X1 Masaüstü Bilgisayar, orta kule ve 12 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Kasa": "Orta kule",
+      "İşlemci": "12 çekirdekli işlemci",
+      "Bellek": "16 GB",
+      "Depolama": "2 TB SSD",
+      "Bağlantı": "Gigabit Ethernet + Wi-Fi 6"
+    },
+    "tags": [
+      "Masaüstü Bilgisayar",
+      "Vertex"
+    ],
+    "isNew": false,
+    "campaignId": "k01",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p024",
+    "slug": "lumen-tower-x2-masaustu-bilgisayar",
+    "name": "Lumen Tower X2 Masaüstü Bilgisayar",
+    "categoryId": "c03",
+    "brandId": "b04",
+    "price": 33399,
+    "oldPrice": 37799,
+    "rating": 4.7,
+    "reviewCount": 276,
+    "stock": 25,
+    "hue": 277,
+    "shortDescription": "Küp · 10 çekirdekli işlemci",
+    "description": "Lumen Tower X2 Masaüstü Bilgisayar, küp ve 10 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Kasa": "Küp",
+      "İşlemci": "10 çekirdekli işlemci",
+      "Bellek": "32 GB",
+      "Depolama": "256 GB SSD",
+      "Bağlantı": "Wi-Fi 6 + Bluetooth 5.2"
+    },
+    "tags": [
+      "Masaüstü Bilgisayar",
+      "Lumen"
+    ],
+    "isNew": false,
+    "campaignId": "k01",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p025",
+    "slug": "orbit-mini-m1-masaustu-bilgisayar",
+    "name": "Orbit Mini M1 Masaüstü Bilgisayar",
+    "categoryId": "c03",
+    "brandId": "b05",
+    "price": 37799,
+    "oldPrice": null,
+    "rating": 4.3,
+    "reviewCount": 326,
+    "stock": 14,
+    "hue": 273,
+    "shortDescription": "Hepsi bir arada · 8 çekirdekli işlemci",
+    "description": "Orbit Mini M1 Masaüstü Bilgisayar, hepsi bir arada ve 8 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Kasa": "Hepsi bir arada",
+      "İşlemci": "8 çekirdekli işlemci",
+      "Bellek": "32 GB",
+      "Depolama": "512 GB SSD",
+      "Bağlantı": "Wi-Fi 6 + Bluetooth 5.2"
+    },
+    "tags": [
+      "Masaüstü Bilgisayar",
+      "Orbit"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p026",
+    "slug": "helix-mini-m3-masaustu-bilgisayar",
+    "name": "Helix Mini M3 Masaüstü Bilgisayar",
+    "categoryId": "c03",
+    "brandId": "b06",
+    "price": 29599,
+    "oldPrice": 33199,
+    "rating": 4.2,
+    "reviewCount": 17,
+    "stock": 48,
+    "hue": 268,
+    "shortDescription": "Küp · 6 çekirdekli işlemci",
+    "description": "Helix Mini M3 Masaüstü Bilgisayar, küp ve 6 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Kasa": "Küp",
+      "İşlemci": "6 çekirdekli işlemci",
+      "Bellek": "64 GB",
+      "Depolama": "2 TB SSD",
+      "Bağlantı": "Wi-Fi 6E + Bluetooth 5.3"
+    },
+    "tags": [
+      "Masaüstü Bilgisayar",
+      "Helix"
+    ],
+    "isNew": false,
+    "campaignId": "k01",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p027",
+    "slug": "kryon-all-in-one-24-masaustu-bilgisayar",
+    "name": "Kryon All-in-One 24 Masaüstü Bilgisayar",
+    "categoryId": "c03",
+    "brandId": "b07",
+    "price": 33399,
+    "oldPrice": 43299,
+    "rating": 4.3,
+    "reviewCount": 188,
+    "stock": 6,
+    "hue": 269,
+    "shortDescription": "Mini kule · 6 çekirdekli işlemci",
+    "description": "Kryon All-in-One 24 Masaüstü Bilgisayar, mini kule ve 6 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Kasa": "Mini kule",
+      "İşlemci": "6 çekirdekli işlemci",
+      "Bellek": "32 GB",
+      "Depolama": "1 TB SSD",
+      "Bağlantı": "Gigabit Ethernet + Wi-Fi 6"
+    },
+    "tags": [
+      "Masaüstü Bilgisayar",
+      "Kryon"
+    ],
+    "isNew": true,
+    "campaignId": "k01",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p028",
+    "slug": "zenith-all-in-one-27-masaustu-bilgisayar",
+    "name": "Zenith All-in-One 27 Masaüstü Bilgisayar",
+    "categoryId": "c03",
+    "brandId": "b08",
+    "price": 44899,
+    "oldPrice": 52199,
+    "rating": 5,
+    "reviewCount": 382,
+    "stock": 19,
+    "hue": 271,
+    "shortDescription": "Orta kule · 14 çekirdekli işlemci",
+    "description": "Zenith All-in-One 27 Masaüstü Bilgisayar, orta kule ve 14 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Kasa": "Orta kule",
+      "İşlemci": "14 çekirdekli işlemci",
+      "Bellek": "16 GB",
+      "Depolama": "1 TB SSD",
+      "Bağlantı": "Wi-Fi 6E + Bluetooth 5.3"
+    },
+    "tags": [
+      "Masaüstü Bilgisayar",
+      "Zenith"
+    ],
+    "isNew": false,
+    "campaignId": "k01",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p029",
+    "slug": "aero-station-s5-masaustu-bilgisayar",
+    "name": "Aero Station S5 Masaüstü Bilgisayar",
+    "categoryId": "c03",
+    "brandId": "b01",
+    "price": 56199,
+    "oldPrice": 67999,
+    "rating": 4.1,
+    "reviewCount": 179,
+    "stock": 7,
+    "hue": 275,
+    "shortDescription": "Mini kule · 12 çekirdekli işlemci",
+    "description": "Aero Station S5 Masaüstü Bilgisayar, mini kule ve 12 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Kasa": "Mini kule",
+      "İşlemci": "12 çekirdekli işlemci",
+      "Bellek": "8 GB",
+      "Depolama": "1 TB SSD",
+      "Bağlantı": "Wi-Fi 6 + Bluetooth 5.2"
+    },
+    "tags": [
+      "Masaüstü Bilgisayar",
+      "Aero"
+    ],
+    "isNew": false,
+    "campaignId": "k01",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p030",
+    "slug": "pulse-cube-c2-masaustu-bilgisayar",
+    "name": "Pulse Cube C2 Masaüstü Bilgisayar",
+    "categoryId": "c03",
+    "brandId": "b02",
+    "price": 55399,
+    "oldPrice": null,
+    "rating": 4.3,
+    "reviewCount": 381,
+    "stock": 50,
+    "hue": 249,
+    "shortDescription": "Mini kule · 12 çekirdekli işlemci",
+    "description": "Pulse Cube C2 Masaüstü Bilgisayar, mini kule ve 12 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Kasa": "Mini kule",
+      "İşlemci": "12 çekirdekli işlemci",
+      "Bellek": "32 GB",
+      "Depolama": "1 TB SSD",
+      "Bağlantı": "Wi-Fi 6E + Bluetooth 5.3"
+    },
+    "tags": [
+      "Masaüstü Bilgisayar",
+      "Pulse"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p031",
+    "slug": "vertex-forge-f9-masaustu-bilgisayar",
+    "name": "Vertex Forge F9 Masaüstü Bilgisayar",
+    "categoryId": "c03",
+    "brandId": "b03",
+    "price": 56299,
+    "oldPrice": 71299,
+    "rating": 3.6,
+    "reviewCount": 196,
+    "stock": 14,
+    "hue": 254,
+    "shortDescription": "Hepsi bir arada · 14 çekirdekli işlemci",
+    "description": "Vertex Forge F9 Masaüstü Bilgisayar, hepsi bir arada ve 14 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Kasa": "Hepsi bir arada",
+      "İşlemci": "14 çekirdekli işlemci",
+      "Bellek": "16 GB",
+      "Depolama": "256 GB SSD",
+      "Bağlantı": "Wi-Fi 6E + Bluetooth 5.3"
+    },
+    "tags": [
+      "Masaüstü Bilgisayar",
+      "Vertex"
+    ],
+    "isNew": false,
+    "campaignId": "k01",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p032",
+    "slug": "lumen-core-d3-masaustu-bilgisayar",
+    "name": "Lumen Core D3 Masaüstü Bilgisayar",
+    "categoryId": "c03",
+    "brandId": "b04",
+    "price": 64199,
+    "oldPrice": null,
+    "rating": 4.3,
+    "reviewCount": 423,
+    "stock": 24,
+    "hue": 270,
+    "shortDescription": "Hepsi bir arada · 10 çekirdekli işlemci",
+    "description": "Lumen Core D3 Masaüstü Bilgisayar, hepsi bir arada ve 10 çekirdekli işlemci özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Kasa": "Hepsi bir arada",
+      "İşlemci": "10 çekirdekli işlemci",
+      "Bellek": "32 GB",
+      "Depolama": "1 TB SSD",
+      "Bağlantı": "Gigabit Ethernet + Wi-Fi 6"
+    },
+    "tags": [
+      "Masaüstü Bilgisayar",
+      "Lumen"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "16 GB / 512 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "16 GB / 1 TB",
+        "priceDelta": 2500
+      },
+      {
+        "id": "v3",
+        "label": "32 GB / 1 TB",
+        "priceDelta": 5500
+      }
+    ]
+  },
+  {
+    "id": "p033",
+    "slug": "lumen-view-24-monitor",
+    "name": "Lumen View 24 Monitör",
+    "categoryId": "c04",
+    "brandId": "b04",
+    "price": 7799,
+    "oldPrice": 9099,
+    "rating": 3.9,
+    "reviewCount": 329,
+    "stock": 38,
+    "hue": 164,
+    "shortDescription": "24\" · 2560×1440",
+    "description": "Lumen View 24 Monitör, 24\" ve 2560×1440 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran Boyutu": "24\"",
+      "Çözünürlük": "2560×1440",
+      "Panel": "VA",
+      "Yenileme Hızı": "75 Hz",
+      "Tepki Süresi": "5 ms"
+    },
+    "tags": [
+      "Monitör",
+      "Lumen"
+    ],
+    "isNew": false,
+    "campaignId": "k04",
+    "variants": []
+  },
+  {
+    "id": "p034",
+    "slug": "orbit-view-27-monitor",
+    "name": "Orbit View 27 Monitör",
+    "categoryId": "c04",
+    "brandId": "b05",
+    "price": 12799,
+    "oldPrice": null,
+    "rating": 4,
+    "reviewCount": 280,
+    "stock": 48,
+    "hue": 166,
+    "shortDescription": "27\" · 3840×2160",
+    "description": "Orbit View 27 Monitör, 27\" ve 3840×2160 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran Boyutu": "27\"",
+      "Çözünürlük": "3840×2160",
+      "Panel": "IPS",
+      "Yenileme Hızı": "144 Hz",
+      "Tepki Süresi": "4 ms"
+    },
+    "tags": [
+      "Monitör",
+      "Orbit"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p035",
+    "slug": "helix-vision-27-monitor",
+    "name": "Helix Vision 27 Monitör",
+    "categoryId": "c04",
+    "brandId": "b06",
+    "price": 10899,
+    "oldPrice": 13599,
+    "rating": 4,
+    "reviewCount": 393,
+    "stock": 39,
+    "hue": 184,
+    "shortDescription": "27\" · 2560×1440",
+    "description": "Helix Vision 27 Monitör, 27\" ve 2560×1440 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran Boyutu": "27\"",
+      "Çözünürlük": "2560×1440",
+      "Panel": "OLED",
+      "Yenileme Hızı": "75 Hz",
+      "Tepki Süresi": "5 ms"
+    },
+    "tags": [
+      "Monitör",
+      "Helix"
+    ],
+    "isNew": true,
+    "campaignId": "k04",
+    "variants": []
+  },
+  {
+    "id": "p036",
+    "slug": "kryon-vision-32-monitor",
+    "name": "Kryon Vision 32 Monitör",
+    "categoryId": "c04",
+    "brandId": "b07",
+    "price": 13499,
+    "oldPrice": 15799,
+    "rating": 4.7,
+    "reviewCount": 158,
+    "stock": 53,
+    "hue": 160,
+    "shortDescription": "32\" · 2560×1440",
+    "description": "Kryon Vision 32 Monitör, 32\" ve 2560×1440 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran Boyutu": "32\"",
+      "Çözünürlük": "2560×1440",
+      "Panel": "IPS",
+      "Yenileme Hızı": "75 Hz",
+      "Tepki Süresi": "5 ms"
+    },
+    "tags": [
+      "Monitör",
+      "Kryon"
+    ],
+    "isNew": true,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p037",
+    "slug": "zenith-curve-34-monitor",
+    "name": "Zenith Curve 34 Monitör",
+    "categoryId": "c04",
+    "brandId": "b08",
+    "price": 10599,
+    "oldPrice": 12999,
+    "rating": 4.4,
+    "reviewCount": 399,
+    "stock": 14,
+    "hue": 154,
+    "shortDescription": "34\" Ultrawide · 3440×1440",
+    "description": "Zenith Curve 34 Monitör, 34\" ultrawide ve 3440×1440 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran Boyutu": "34\" Ultrawide",
+      "Çözünürlük": "3440×1440",
+      "Panel": "VA",
+      "Yenileme Hızı": "75 Hz",
+      "Tepki Süresi": "5 ms"
+    },
+    "tags": [
+      "Monitör",
+      "Zenith"
+    ],
+    "isNew": false,
+    "campaignId": "k04",
+    "variants": []
+  },
+  {
+    "id": "p038",
+    "slug": "aero-curve-49-monitor",
+    "name": "Aero Curve 49 Monitör",
+    "categoryId": "c04",
+    "brandId": "b01",
+    "price": 12599,
+    "oldPrice": null,
+    "rating": 4.8,
+    "reviewCount": 304,
+    "stock": 60,
+    "hue": 172,
+    "shortDescription": "49\" Süper Ultrawide · 5120×1440",
+    "description": "Aero Curve 49 Monitör, 49\" süper ultrawide ve 5120×1440 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran Boyutu": "49\" Süper Ultrawide",
+      "Çözünürlük": "5120×1440",
+      "Panel": "OLED",
+      "Yenileme Hızı": "144 Hz",
+      "Tepki Süresi": "5 ms"
+    },
+    "tags": [
+      "Monitör",
+      "Aero"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p039",
+    "slug": "pulse-pixel-24-monitor",
+    "name": "Pulse Pixel 24 Monitör",
+    "categoryId": "c04",
+    "brandId": "b02",
+    "price": 16099,
+    "oldPrice": 17799,
+    "rating": 3.9,
+    "reviewCount": 277,
+    "stock": 3,
+    "hue": 157,
+    "shortDescription": "24\" · 1920×1080",
+    "description": "Pulse Pixel 24 Monitör, 24\" ve 1920×1080 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran Boyutu": "24\"",
+      "Çözünürlük": "1920×1080",
+      "Panel": "IPS",
+      "Yenileme Hızı": "240 Hz",
+      "Tepki Süresi": "5 ms"
+    },
+    "tags": [
+      "Monitör",
+      "Pulse"
+    ],
+    "isNew": false,
+    "campaignId": "k04",
+    "variants": []
+  },
+  {
+    "id": "p040",
+    "slug": "vertex-pixel-27-monitor",
+    "name": "Vertex Pixel 27 Monitör",
+    "categoryId": "c04",
+    "brandId": "b03",
+    "price": 19799,
+    "oldPrice": 24099,
+    "rating": 4.4,
+    "reviewCount": 363,
+    "stock": 55,
+    "hue": 185,
+    "shortDescription": "27\" · 2560×1440",
+    "description": "Vertex Pixel 27 Monitör, 27\" ve 2560×1440 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran Boyutu": "27\"",
+      "Çözünürlük": "2560×1440",
+      "Panel": "OLED",
+      "Yenileme Hızı": "165 Hz",
+      "Tepki Süresi": "5 ms"
+    },
+    "tags": [
+      "Monitör",
+      "Vertex"
+    ],
+    "isNew": false,
+    "campaignId": "k04",
+    "variants": []
+  },
+  {
+    "id": "p041",
+    "slug": "lumen-arc-32-monitor",
+    "name": "Lumen Arc 32 Monitör",
+    "categoryId": "c04",
+    "brandId": "b04",
+    "price": 19599,
+    "oldPrice": null,
+    "rating": 4.9,
+    "reviewCount": 422,
+    "stock": 44,
+    "hue": 171,
+    "shortDescription": "32\" · 3840×2160",
+    "description": "Lumen Arc 32 Monitör, 32\" ve 3840×2160 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran Boyutu": "32\"",
+      "Çözünürlük": "3840×2160",
+      "Panel": "VA",
+      "Yenileme Hızı": "144 Hz",
+      "Tepki Süresi": "4 ms"
+    },
+    "tags": [
+      "Monitör",
+      "Lumen"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p042",
+    "slug": "orbit-flow-28-monitor",
+    "name": "Orbit Flow 28 Monitör",
+    "categoryId": "c04",
+    "brandId": "b05",
+    "price": 20999,
+    "oldPrice": null,
+    "rating": 3.9,
+    "reviewCount": 432,
+    "stock": 10,
+    "hue": 180,
+    "shortDescription": "28\" · 2560×1440",
+    "description": "Orbit Flow 28 Monitör, 28\" ve 2560×1440 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran Boyutu": "28\"",
+      "Çözünürlük": "2560×1440",
+      "Panel": "VA",
+      "Yenileme Hızı": "165 Hz",
+      "Tepki Süresi": "4 ms"
+    },
+    "tags": [
+      "Monitör",
+      "Orbit"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p043",
+    "slug": "helix-hz-25-monitor",
+    "name": "Helix Hz 25 Monitör",
+    "categoryId": "c04",
+    "brandId": "b06",
+    "price": 22899,
+    "oldPrice": 29299,
+    "rating": 4.1,
+    "reviewCount": 172,
+    "stock": 33,
+    "hue": 157,
+    "shortDescription": "25\" · 1920×1080",
+    "description": "Helix Hz 25 Monitör, 25\" ve 1920×1080 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran Boyutu": "25\"",
+      "Çözünürlük": "1920×1080",
+      "Panel": "VA",
+      "Yenileme Hızı": "165 Hz",
+      "Tepki Süresi": "5 ms"
+    },
+    "tags": [
+      "Monitör",
+      "Helix"
+    ],
+    "isNew": false,
+    "campaignId": "k04",
+    "variants": []
+  },
+  {
+    "id": "p044",
+    "slug": "kryon-hz-27-monitor",
+    "name": "Kryon Hz 27 Monitör",
+    "categoryId": "c04",
+    "brandId": "b07",
+    "price": 27299,
+    "oldPrice": 32999,
+    "rating": 4,
+    "reviewCount": 309,
+    "stock": 20,
+    "hue": 184,
+    "shortDescription": "27\" · 2560×1440",
+    "description": "Kryon Hz 27 Monitör, 27\" ve 2560×1440 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran Boyutu": "27\"",
+      "Çözünürlük": "2560×1440",
+      "Panel": "IPS",
+      "Yenileme Hızı": "240 Hz",
+      "Tepki Süresi": "5 ms"
+    },
+    "tags": [
+      "Monitör",
+      "Kryon"
+    ],
+    "isNew": true,
+    "campaignId": "k04",
+    "variants": []
+  },
+  {
+    "id": "p045",
+    "slug": "orbit-titan-8g-ekran-karti",
+    "name": "Orbit Titan 8G Ekran Kartı",
+    "categoryId": "c05",
+    "brandId": "b05",
+    "price": 11499,
+    "oldPrice": null,
+    "rating": 4.7,
+    "reviewCount": 82,
+    "stock": 13,
+    "hue": 27,
+    "shortDescription": "8 GB GDDR6 · 384-bit",
+    "description": "Orbit Titan 8G Ekran Kartı, 8 gb gddr6 ve 384-bit özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bellek": "8 GB GDDR6",
+      "Bellek Arayüzü": "384-bit",
+      "Soğutma": "Üç fan",
+      "Güç Girişi": "1×8 pin",
+      "Çıkışlar": "3× DisplayPort, 1× HDMI"
+    },
+    "tags": [
+      "Ekran Kartı",
+      "Orbit"
+    ],
+    "isNew": true,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p046",
+    "slug": "helix-titan-12g-ekran-karti",
+    "name": "Helix Titan 12G Ekran Kartı",
+    "categoryId": "c05",
+    "brandId": "b06",
+    "price": 27699,
+    "oldPrice": null,
+    "rating": 4.8,
+    "reviewCount": 212,
+    "stock": 22,
+    "hue": 14,
+    "shortDescription": "8 GB GDDR6 · 128-bit",
+    "description": "Helix Titan 12G Ekran Kartı, 8 gb gddr6 ve 128-bit özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bellek": "8 GB GDDR6",
+      "Bellek Arayüzü": "128-bit",
+      "Soğutma": "Üç fan",
+      "Güç Girişi": "12VHPWR",
+      "Çıkışlar": "3× DisplayPort, 1× HDMI"
+    },
+    "tags": [
+      "Ekran Kartı",
+      "Helix"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p047",
+    "slug": "kryon-titan-16g-ekran-karti",
+    "name": "Kryon Titan 16G Ekran Kartı",
+    "categoryId": "c05",
+    "brandId": "b07",
+    "price": 23299,
+    "oldPrice": 26299,
+    "rating": 5,
+    "reviewCount": 252,
+    "stock": 54,
+    "hue": 13,
+    "shortDescription": "16 GB GDDR6X · 128-bit",
+    "description": "Kryon Titan 16G Ekran Kartı, 16 gb gddr6x ve 128-bit özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bellek": "16 GB GDDR6X",
+      "Bellek Arayüzü": "128-bit",
+      "Soğutma": "Sıvı soğutma",
+      "Güç Girişi": "1×8 pin",
+      "Çıkışlar": "3× DisplayPort, 1× HDMI"
+    },
+    "tags": [
+      "Ekran Kartı",
+      "Kryon"
+    ],
+    "isNew": true,
+    "campaignId": "k02",
+    "variants": []
+  },
+  {
+    "id": "p048",
+    "slug": "zenith-edge-6g-ekran-karti",
+    "name": "Zenith Edge 6G Ekran Kartı",
+    "categoryId": "c05",
+    "brandId": "b08",
+    "price": 23099,
+    "oldPrice": null,
+    "rating": 4.2,
+    "reviewCount": 265,
+    "stock": 30,
+    "hue": 32,
+    "shortDescription": "24 GB GDDR6X · 128-bit",
+    "description": "Zenith Edge 6G Ekran Kartı, 24 gb gddr6x ve 128-bit özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bellek": "24 GB GDDR6X",
+      "Bellek Arayüzü": "128-bit",
+      "Soğutma": "Üç fan",
+      "Güç Girişi": "2×8 pin",
+      "Çıkışlar": "3× DisplayPort, 1× HDMI"
+    },
+    "tags": [
+      "Ekran Kartı",
+      "Zenith"
+    ],
+    "isNew": true,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p049",
+    "slug": "aero-edge-8g-ekran-karti",
+    "name": "Aero Edge 8G Ekran Kartı",
+    "categoryId": "c05",
+    "brandId": "b01",
+    "price": 38999,
+    "oldPrice": null,
+    "rating": 3.7,
+    "reviewCount": 77,
+    "stock": 59,
+    "hue": 25,
+    "shortDescription": "6 GB GDDR6 · 384-bit",
+    "description": "Aero Edge 8G Ekran Kartı, 6 gb gddr6 ve 384-bit özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bellek": "6 GB GDDR6",
+      "Bellek Arayüzü": "384-bit",
+      "Soğutma": "Üç fan",
+      "Güç Girişi": "2×8 pin",
+      "Çıkışlar": "3× DisplayPort, 1× HDMI"
+    },
+    "tags": [
+      "Ekran Kartı",
+      "Aero"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p050",
+    "slug": "pulse-pulse-10g-ekran-karti",
+    "name": "Pulse Pulse 10G Ekran Kartı",
+    "categoryId": "c05",
+    "brandId": "b02",
+    "price": 33799,
+    "oldPrice": 39699,
+    "rating": 4.8,
+    "reviewCount": 159,
+    "stock": 28,
+    "hue": 44,
+    "shortDescription": "24 GB GDDR6X · 128-bit",
+    "description": "Pulse Pulse 10G Ekran Kartı, 24 gb gddr6x ve 128-bit özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bellek": "24 GB GDDR6X",
+      "Bellek Arayüzü": "128-bit",
+      "Soğutma": "Çift fan",
+      "Güç Girişi": "12VHPWR",
+      "Çıkışlar": "3× DisplayPort, 1× HDMI"
+    },
+    "tags": [
+      "Ekran Kartı",
+      "Pulse"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p051",
+    "slug": "vertex-pulse-12g-ekran-karti",
+    "name": "Vertex Pulse 12G Ekran Kartı",
+    "categoryId": "c05",
+    "brandId": "b03",
+    "price": 37299,
+    "oldPrice": null,
+    "rating": 4.8,
+    "reviewCount": 478,
+    "stock": 35,
+    "hue": 29,
+    "shortDescription": "12 GB GDDR6 · 192-bit",
+    "description": "Vertex Pulse 12G Ekran Kartı, 12 gb gddr6 ve 192-bit özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bellek": "12 GB GDDR6",
+      "Bellek Arayüzü": "192-bit",
+      "Soğutma": "Üç fan",
+      "Güç Girişi": "12VHPWR",
+      "Çıkışlar": "3× DisplayPort, 1× HDMI"
+    },
+    "tags": [
+      "Ekran Kartı",
+      "Vertex"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p052",
+    "slug": "lumen-core-8g-ekran-karti",
+    "name": "Lumen Core 8G Ekran Kartı",
+    "categoryId": "c05",
+    "brandId": "b04",
+    "price": 49199,
+    "oldPrice": 59599,
+    "rating": 3.9,
+    "reviewCount": 306,
+    "stock": 25,
+    "hue": 16,
+    "shortDescription": "12 GB GDDR6 · 384-bit",
+    "description": "Lumen Core 8G Ekran Kartı, 12 gb gddr6 ve 384-bit özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bellek": "12 GB GDDR6",
+      "Bellek Arayüzü": "384-bit",
+      "Soğutma": "Üç fan",
+      "Güç Girişi": "12VHPWR",
+      "Çıkışlar": "3× DisplayPort, 1× HDMI"
+    },
+    "tags": [
+      "Ekran Kartı",
+      "Lumen"
+    ],
+    "isNew": true,
+    "campaignId": "k02",
+    "variants": []
+  },
+  {
+    "id": "p053",
+    "slug": "orbit-core-16g-ekran-karti",
+    "name": "Orbit Core 16G Ekran Kartı",
+    "categoryId": "c05",
+    "brandId": "b05",
+    "price": 53599,
+    "oldPrice": null,
+    "rating": 3.6,
+    "reviewCount": 140,
+    "stock": 0,
+    "hue": 20,
+    "shortDescription": "12 GB GDDR6 · 128-bit",
+    "description": "Orbit Core 16G Ekran Kartı, 12 gb gddr6 ve 128-bit özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bellek": "12 GB GDDR6",
+      "Bellek Arayüzü": "128-bit",
+      "Soğutma": "Çift fan",
+      "Güç Girişi": "1×8 pin",
+      "Çıkışlar": "3× DisplayPort, 1× HDMI"
+    },
+    "tags": [
+      "Ekran Kartı",
+      "Orbit"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p054",
+    "slug": "helix-apex-24g-ekran-karti",
+    "name": "Helix Apex 24G Ekran Kartı",
+    "categoryId": "c05",
+    "brandId": "b06",
+    "price": 44799,
+    "oldPrice": 55599,
+    "rating": 4.4,
+    "reviewCount": 197,
+    "stock": 20,
+    "hue": 12,
+    "shortDescription": "6 GB GDDR6 · 384-bit",
+    "description": "Helix Apex 24G Ekran Kartı, 6 gb gddr6 ve 384-bit özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bellek": "6 GB GDDR6",
+      "Bellek Arayüzü": "384-bit",
+      "Soğutma": "Çift fan",
+      "Güç Girişi": "12VHPWR",
+      "Çıkışlar": "3× DisplayPort, 1× HDMI"
+    },
+    "tags": [
+      "Ekran Kartı",
+      "Helix"
+    ],
+    "isNew": true,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p055",
+    "slug": "helix-atlas-650-anakart",
+    "name": "Helix Atlas 650 Anakart",
+    "categoryId": "c06",
+    "brandId": "b06",
+    "price": 3899,
+    "oldPrice": 4199,
+    "rating": 3.6,
+    "reviewCount": 463,
+    "stock": 55,
+    "hue": 150,
+    "shortDescription": "Micro-ATX · DDR5 5600",
+    "description": "Helix Atlas 650 Anakart, micro-atx ve ddr5 5600 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Form Faktörü": "Micro-ATX",
+      "Bellek Desteği": "DDR5 5600",
+      "M.2 Yuvası": "3 adet",
+      "Ağ": "2.5 Gigabit Ethernet"
+    },
+    "tags": [
+      "Anakart",
+      "Helix"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p056",
+    "slug": "kryon-atlas-760-anakart",
+    "name": "Kryon Atlas 760 Anakart",
+    "categoryId": "c06",
+    "brandId": "b07",
+    "price": 5999,
+    "oldPrice": 7299,
+    "rating": 4.9,
+    "reviewCount": 436,
+    "stock": 55,
+    "hue": 126,
+    "shortDescription": "Micro-ATX · DDR5 5600",
+    "description": "Kryon Atlas 760 Anakart, micro-atx ve ddr5 5600 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Form Faktörü": "Micro-ATX",
+      "Bellek Desteği": "DDR5 5600",
+      "M.2 Yuvası": "1 adet",
+      "Ağ": "Gigabit + Wi-Fi 6E"
+    },
+    "tags": [
+      "Anakart",
+      "Kryon"
+    ],
+    "isNew": true,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p057",
+    "slug": "zenith-atlas-790-anakart",
+    "name": "Zenith Atlas 790 Anakart",
+    "categoryId": "c06",
+    "brandId": "b08",
+    "price": 6799,
+    "oldPrice": null,
+    "rating": 4,
+    "reviewCount": 281,
+    "stock": 18,
+    "hue": 125,
+    "shortDescription": "ATX · DDR5 5600",
+    "description": "Zenith Atlas 790 Anakart, atx ve ddr5 5600 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Form Faktörü": "ATX",
+      "Bellek Desteği": "DDR5 5600",
+      "M.2 Yuvası": "3 adet",
+      "Ağ": "2.5G + Wi-Fi 7"
+    },
+    "tags": [
+      "Anakart",
+      "Zenith"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p058",
+    "slug": "aero-atlas-670-anakart",
+    "name": "Aero Atlas 670 Anakart",
+    "categoryId": "c06",
+    "brandId": "b01",
+    "price": 7299,
+    "oldPrice": null,
+    "rating": 4.2,
+    "reviewCount": 23,
+    "stock": 34,
+    "hue": 144,
+    "shortDescription": "ATX · DDR5 6400",
+    "description": "Aero Atlas 670 Anakart, atx ve ddr5 6400 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Form Faktörü": "ATX",
+      "Bellek Desteği": "DDR5 6400",
+      "M.2 Yuvası": "1 adet",
+      "Ağ": "Gigabit + Wi-Fi 6E"
+    },
+    "tags": [
+      "Anakart",
+      "Aero"
+    ],
+    "isNew": true,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p059",
+    "slug": "pulse-prime-610-anakart",
+    "name": "Pulse Prime 610 Anakart",
+    "categoryId": "c06",
+    "brandId": "b02",
+    "price": 9199,
+    "oldPrice": null,
+    "rating": 4.5,
+    "reviewCount": 121,
+    "stock": 40,
+    "hue": 124,
+    "shortDescription": "Micro-ATX · DDR5 6400",
+    "description": "Pulse Prime 610 Anakart, micro-atx ve ddr5 6400 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Form Faktörü": "Micro-ATX",
+      "Bellek Desteği": "DDR5 6400",
+      "M.2 Yuvası": "2 adet",
+      "Ağ": "2.5G + Wi-Fi 7"
+    },
+    "tags": [
+      "Anakart",
+      "Pulse"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p060",
+    "slug": "vertex-prime-550-anakart",
+    "name": "Vertex Prime 550 Anakart",
+    "categoryId": "c06",
+    "brandId": "b03",
+    "price": 11399,
+    "oldPrice": null,
+    "rating": 4.8,
+    "reviewCount": 392,
+    "stock": 30,
+    "hue": 128,
+    "shortDescription": "Micro-ATX · DDR4 3200",
+    "description": "Vertex Prime 550 Anakart, micro-atx ve ddr4 3200 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Form Faktörü": "Micro-ATX",
+      "Bellek Desteği": "DDR4 3200",
+      "M.2 Yuvası": "3 adet",
+      "Ağ": "Gigabit + Wi-Fi 6E"
+    },
+    "tags": [
+      "Anakart",
+      "Vertex"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p061",
+    "slug": "lumen-forge-790-anakart",
+    "name": "Lumen Forge 790 Anakart",
+    "categoryId": "c06",
+    "brandId": "b04",
+    "price": 13099,
+    "oldPrice": null,
+    "rating": 4.6,
+    "reviewCount": 121,
+    "stock": 37,
+    "hue": 138,
+    "shortDescription": "Mini-ITX · DDR5 6400",
+    "description": "Lumen Forge 790 Anakart, mini-itx ve ddr5 6400 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Form Faktörü": "Mini-ITX",
+      "Bellek Desteği": "DDR5 6400",
+      "M.2 Yuvası": "3 adet",
+      "Ağ": "2.5 Gigabit Ethernet"
+    },
+    "tags": [
+      "Anakart",
+      "Lumen"
+    ],
+    "isNew": true,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p062",
+    "slug": "orbit-forge-570-anakart",
+    "name": "Orbit Forge 570 Anakart",
+    "categoryId": "c06",
+    "brandId": "b05",
+    "price": 14499,
+    "oldPrice": null,
+    "rating": 3.7,
+    "reviewCount": 440,
+    "stock": 48,
+    "hue": 126,
+    "shortDescription": "Mini-ITX · DDR5 5600",
+    "description": "Orbit Forge 570 Anakart, mini-itx ve ddr5 5600 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Form Faktörü": "Mini-ITX",
+      "Bellek Desteği": "DDR5 5600",
+      "M.2 Yuvası": "2 adet",
+      "Ağ": "2.5G + Wi-Fi 7"
+    },
+    "tags": [
+      "Anakart",
+      "Orbit"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p063",
+    "slug": "helix-mini-660-anakart",
+    "name": "Helix Mini 660 Anakart",
+    "categoryId": "c06",
+    "brandId": "b06",
+    "price": 13999,
+    "oldPrice": null,
+    "rating": 3.6,
+    "reviewCount": 467,
+    "stock": 13,
+    "hue": 149,
+    "shortDescription": "Mini-ITX · DDR4 3200",
+    "description": "Helix Mini 660 Anakart, mini-itx ve ddr4 3200 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Form Faktörü": "Mini-ITX",
+      "Bellek Desteği": "DDR4 3200",
+      "M.2 Yuvası": "3 adet",
+      "Ağ": "2.5G + Wi-Fi 7"
+    },
+    "tags": [
+      "Anakart",
+      "Helix"
+    ],
+    "isNew": true,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p064",
+    "slug": "kryon-mini-670-anakart",
+    "name": "Kryon Mini 670 Anakart",
+    "categoryId": "c06",
+    "brandId": "b07",
+    "price": 15999,
+    "oldPrice": null,
+    "rating": 4.2,
+    "reviewCount": 170,
+    "stock": 11,
+    "hue": 150,
+    "shortDescription": "ATX · DDR5 6400",
+    "description": "Kryon Mini 670 Anakart, atx ve ddr5 6400 özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Form Faktörü": "ATX",
+      "Bellek Desteği": "DDR5 6400",
+      "M.2 Yuvası": "2 adet",
+      "Ağ": "2.5G + Wi-Fi 7"
+    },
+    "tags": [
+      "Anakart",
+      "Kryon"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p065",
+    "slug": "kryon-link-ax3000-yonlendirici",
+    "name": "Kryon Link AX3000 Yönlendirici",
+    "categoryId": "c07",
+    "brandId": "b07",
+    "price": 2899,
+    "oldPrice": null,
+    "rating": 3.8,
+    "reviewCount": 116,
+    "stock": 37,
+    "hue": 228,
+    "shortDescription": "Wi-Fi 7 · 3000 Mbps",
+    "description": "Kryon Link AX3000 Yönlendirici, wi-fi 7 ve 3000 mbps özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Wi-Fi Standardı": "Wi-Fi 7",
+      "Maksimum Hız": "3000 Mbps",
+      "Ethernet Portu": "8× Gigabit",
+      "Kapsama": "500 m²"
+    },
+    "tags": [
+      "Aksesuar",
+      "Kryon"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p066",
+    "slug": "zenith-link-ax5400-yonlendirici",
+    "name": "Zenith Link AX5400 Yönlendirici",
+    "categoryId": "c07",
+    "brandId": "b08",
+    "price": 3399,
+    "oldPrice": 4299,
+    "rating": 3.8,
+    "reviewCount": 136,
+    "stock": 25,
+    "hue": 197,
+    "shortDescription": "Wi-Fi 6 · 1200 Mbps",
+    "description": "Zenith Link AX5400 Yönlendirici, wi-fi 6 ve 1200 mbps özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Wi-Fi Standardı": "Wi-Fi 6",
+      "Maksimum Hız": "1200 Mbps",
+      "Ethernet Portu": "4× Gigabit + 1× 2.5G",
+      "Kapsama": "100 m²"
+    },
+    "tags": [
+      "Aksesuar",
+      "Zenith"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p067",
+    "slug": "aero-mesh-pro-2-li-set",
+    "name": "Aero Mesh Pro 2’li Set",
+    "categoryId": "c07",
+    "brandId": "b01",
+    "price": 3599,
+    "oldPrice": null,
+    "rating": 4.8,
+    "reviewCount": 223,
+    "stock": 18,
+    "hue": 230,
+    "shortDescription": "Wi-Fi 6E · 3000 Mbps",
+    "description": "Aero Mesh Pro 2’li Set, wi-fi 6e ve 3000 mbps özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Wi-Fi Standardı": "Wi-Fi 6E",
+      "Maksimum Hız": "3000 Mbps",
+      "Ethernet Portu": "8× Gigabit",
+      "Kapsama": "200 m²"
+    },
+    "tags": [
+      "Aksesuar",
+      "Aero"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p068",
+    "slug": "pulse-mesh-pro-3-lu-set",
+    "name": "Pulse Mesh Pro 3’lü Set",
+    "categoryId": "c07",
+    "brandId": "b02",
+    "price": 3999,
+    "oldPrice": 4499,
+    "rating": 3.6,
+    "reviewCount": 173,
+    "stock": 42,
+    "hue": 233,
+    "shortDescription": "Wi-Fi 5 · 7200 Mbps",
+    "description": "Pulse Mesh Pro 3’lü Set, wi-fi 5 ve 7200 mbps özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Wi-Fi Standardı": "Wi-Fi 5",
+      "Maksimum Hız": "7200 Mbps",
+      "Ethernet Portu": "8× Gigabit",
+      "Kapsama": "200 m²"
+    },
+    "tags": [
+      "Aksesuar",
+      "Pulse"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p069",
+    "slug": "vertex-range-1200-menzil-genisletici",
+    "name": "Vertex Range 1200 Menzil Genişletici",
+    "categoryId": "c07",
+    "brandId": "b03",
+    "price": 4499,
+    "oldPrice": 5199,
+    "rating": 4,
+    "reviewCount": 473,
+    "stock": 44,
+    "hue": 220,
+    "shortDescription": "Wi-Fi 5 · 3000 Mbps",
+    "description": "Vertex Range 1200 Menzil Genişletici, wi-fi 5 ve 3000 mbps özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Wi-Fi Standardı": "Wi-Fi 5",
+      "Maksimum Hız": "3000 Mbps",
+      "Ethernet Portu": "4× Gigabit + 1× 2.5G",
+      "Kapsama": "200 m²"
+    },
+    "tags": [
+      "Aksesuar",
+      "Vertex"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p070",
+    "slug": "lumen-switch-8-port",
+    "name": "Lumen Switch 8 Port",
+    "categoryId": "c07",
+    "brandId": "b04",
+    "price": 5699,
+    "oldPrice": null,
+    "rating": 4,
+    "reviewCount": 428,
+    "stock": 17,
+    "hue": 210,
+    "shortDescription": "Wi-Fi 5 · 5400 Mbps",
+    "description": "Lumen Switch 8 Port, wi-fi 5 ve 5400 mbps özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Wi-Fi Standardı": "Wi-Fi 5",
+      "Maksimum Hız": "5400 Mbps",
+      "Ethernet Portu": "8× Gigabit",
+      "Kapsama": "200 m²"
+    },
+    "tags": [
+      "Aksesuar",
+      "Lumen"
+    ],
+    "isNew": true,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p071",
+    "slug": "orbit-switch-16-port",
+    "name": "Orbit Switch 16 Port",
+    "categoryId": "c07",
+    "brandId": "b05",
+    "price": 4799,
+    "oldPrice": null,
+    "rating": 4.5,
+    "reviewCount": 446,
+    "stock": 32,
+    "hue": 233,
+    "shortDescription": "Wi-Fi 5 · 5400 Mbps",
+    "description": "Orbit Switch 16 Port, wi-fi 5 ve 5400 mbps özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Wi-Fi Standardı": "Wi-Fi 5",
+      "Maksimum Hız": "5400 Mbps",
+      "Ethernet Portu": "4× Gigabit",
+      "Kapsama": "100 m²"
+    },
+    "tags": [
+      "Aksesuar",
+      "Orbit"
+    ],
+    "isNew": true,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p072",
+    "slug": "helix-usb-c-hub-7-si-1-arada",
+    "name": "Helix USB-C Hub 7’si 1 Arada",
+    "categoryId": "c07",
+    "brandId": "b06",
+    "price": 7199,
+    "oldPrice": null,
+    "rating": 4.8,
+    "reviewCount": 126,
+    "stock": 41,
+    "hue": 211,
+    "shortDescription": "Wi-Fi 6E · 3000 Mbps",
+    "description": "Helix USB-C Hub 7’si 1 Arada, wi-fi 6e ve 3000 mbps özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Wi-Fi Standardı": "Wi-Fi 6E",
+      "Maksimum Hız": "3000 Mbps",
+      "Ethernet Portu": "4× Gigabit + 1× 2.5G",
+      "Kapsama": "350 m²"
+    },
+    "tags": [
+      "Aksesuar",
+      "Helix"
+    ],
+    "isNew": true,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p073",
+    "slug": "kryon-vdsl-modem-router",
+    "name": "Kryon VDSL Modem Router",
+    "categoryId": "c07",
+    "brandId": "b07",
+    "price": 8399,
+    "oldPrice": null,
+    "rating": 4.6,
+    "reviewCount": 11,
+    "stock": 33,
+    "hue": 197,
+    "shortDescription": "Wi-Fi 7 · 7200 Mbps",
+    "description": "Kryon VDSL Modem Router, wi-fi 7 ve 7200 mbps özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Wi-Fi Standardı": "Wi-Fi 7",
+      "Maksimum Hız": "7200 Mbps",
+      "Ethernet Portu": "8× Gigabit",
+      "Kapsama": "200 m²"
+    },
+    "tags": [
+      "Aksesuar",
+      "Kryon"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p074",
+    "slug": "zenith-link-be7200-yonlendirici",
+    "name": "Zenith Link BE7200 Yönlendirici",
+    "categoryId": "c07",
+    "brandId": "b08",
+    "price": 6599,
+    "oldPrice": null,
+    "rating": 4.2,
+    "reviewCount": 163,
+    "stock": 52,
+    "hue": 207,
+    "shortDescription": "Wi-Fi 7 · 1200 Mbps",
+    "description": "Zenith Link BE7200 Yönlendirici, wi-fi 7 ve 1200 mbps özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Wi-Fi Standardı": "Wi-Fi 7",
+      "Maksimum Hız": "1200 Mbps",
+      "Ethernet Portu": "4× Gigabit",
+      "Kapsama": "500 m²"
+    },
+    "tags": [
+      "Aksesuar",
+      "Zenith"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": []
+  },
+  {
+    "id": "p075",
+    "slug": "zenith-one-akilli-telefon",
+    "name": "Zenith One Akıllı Telefon",
+    "categoryId": "c08",
+    "brandId": "b08",
+    "price": 18799,
+    "oldPrice": 23099,
+    "rating": 3.9,
+    "reviewCount": 150,
+    "stock": 29,
+    "hue": 310,
+    "shortDescription": "7.6\" Katlanabilir OLED · 108 MP üçlü kamera",
+    "description": "Zenith One Akıllı Telefon, 7.6\" katlanabilir oled ve 108 mp üçlü kamera özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "7.6\" Katlanabilir OLED",
+      "Kamera": "108 MP üçlü kamera",
+      "Pil": "4500 mAh",
+      "Şarj": "120 W",
+      "Bağlantı": "5G, Wi-Fi 6, NFC"
+    },
+    "tags": [
+      "Akıllı Telefon",
+      "Zenith"
+    ],
+    "isNew": false,
+    "campaignId": "k01",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "128 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "256 GB",
+        "priceDelta": 2000
+      },
+      {
+        "id": "v3",
+        "label": "512 GB",
+        "priceDelta": 4500
+      }
+    ]
+  },
+  {
+    "id": "p076",
+    "slug": "aero-plus-akilli-telefon",
+    "name": "Aero Plus Akıllı Telefon",
+    "categoryId": "c08",
+    "brandId": "b01",
+    "price": 21899,
+    "oldPrice": 26499,
+    "rating": 4.7,
+    "reviewCount": 38,
+    "stock": 13,
+    "hue": 317,
+    "shortDescription": "6.5\" AMOLED 120Hz · 50 MP çift kamera",
+    "description": "Aero Plus Akıllı Telefon, 6.5\" amoled 120hz ve 50 mp çift kamera özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "6.5\" AMOLED 120Hz",
+      "Kamera": "50 MP çift kamera",
+      "Pil": "4500 mAh",
+      "Şarj": "33 W",
+      "Bağlantı": "5G, Wi-Fi 6, NFC"
+    },
+    "tags": [
+      "Akıllı Telefon",
+      "Aero"
+    ],
+    "isNew": false,
+    "campaignId": "k01",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "128 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "256 GB",
+        "priceDelta": 2000
+      },
+      {
+        "id": "v3",
+        "label": "512 GB",
+        "priceDelta": 4500
+      }
+    ]
+  },
+  {
+    "id": "p077",
+    "slug": "pulse-max-akilli-telefon",
+    "name": "Pulse Max Akıllı Telefon",
+    "categoryId": "c08",
+    "brandId": "b02",
+    "price": 16299,
+    "oldPrice": 19699,
+    "rating": 4.2,
+    "reviewCount": 476,
+    "stock": 14,
+    "hue": 298,
+    "shortDescription": "6.1\" OLED 120Hz · 108 MP üçlü kamera",
+    "description": "Pulse Max Akıllı Telefon, 6.1\" oled 120hz ve 108 mp üçlü kamera özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "6.1\" OLED 120Hz",
+      "Kamera": "108 MP üçlü kamera",
+      "Pil": "4500 mAh",
+      "Şarj": "33 W",
+      "Bağlantı": "5G, Wi-Fi 6, NFC"
+    },
+    "tags": [
+      "Akıllı Telefon",
+      "Pulse"
+    ],
+    "isNew": false,
+    "campaignId": "k01",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "128 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "256 GB",
+        "priceDelta": 2000
+      },
+      {
+        "id": "v3",
+        "label": "512 GB",
+        "priceDelta": 4500
+      }
+    ]
+  },
+  {
+    "id": "p078",
+    "slug": "vertex-spark-5g-akilli-telefon",
+    "name": "Vertex Spark 5G Akıllı Telefon",
+    "categoryId": "c08",
+    "brandId": "b03",
+    "price": 24699,
+    "oldPrice": null,
+    "rating": 4.1,
+    "reviewCount": 282,
+    "stock": 25,
+    "hue": 295,
+    "shortDescription": "7.6\" Katlanabilir OLED · 108 MP üçlü kamera",
+    "description": "Vertex Spark 5G Akıllı Telefon, 7.6\" katlanabilir oled ve 108 mp üçlü kamera özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "7.6\" Katlanabilir OLED",
+      "Kamera": "108 MP üçlü kamera",
+      "Pil": "5500 mAh",
+      "Şarj": "67 W",
+      "Bağlantı": "5G, Wi-Fi 6, NFC"
+    },
+    "tags": [
+      "Akıllı Telefon",
+      "Vertex"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "128 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "256 GB",
+        "priceDelta": 2000
+      },
+      {
+        "id": "v3",
+        "label": "512 GB",
+        "priceDelta": 4500
+      }
+    ]
+  },
+  {
+    "id": "p079",
+    "slug": "lumen-spark-lite-akilli-telefon",
+    "name": "Lumen Spark Lite Akıllı Telefon",
+    "categoryId": "c08",
+    "brandId": "b04",
+    "price": 25799,
+    "oldPrice": 32699,
+    "rating": 3.9,
+    "reviewCount": 342,
+    "stock": 56,
+    "hue": 305,
+    "shortDescription": "6.1\" OLED 120Hz · 108 MP üçlü kamera",
+    "description": "Lumen Spark Lite Akıllı Telefon, 6.1\" oled 120hz ve 108 mp üçlü kamera özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "6.1\" OLED 120Hz",
+      "Kamera": "108 MP üçlü kamera",
+      "Pil": "5000 mAh",
+      "Şarj": "33 W",
+      "Bağlantı": "5G, Wi-Fi 6, NFC"
+    },
+    "tags": [
+      "Akıllı Telefon",
+      "Lumen"
+    ],
+    "isNew": false,
+    "campaignId": "k01",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "128 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "256 GB",
+        "priceDelta": 2000
+      },
+      {
+        "id": "v3",
+        "label": "512 GB",
+        "priceDelta": 4500
+      }
+    ]
+  },
+  {
+    "id": "p080",
+    "slug": "orbit-edge-fold-akilli-telefon",
+    "name": "Orbit Edge Fold Akıllı Telefon",
+    "categoryId": "c08",
+    "brandId": "b05",
+    "price": 30699,
+    "oldPrice": null,
+    "rating": 3.6,
+    "reviewCount": 213,
+    "stock": 34,
+    "hue": 299,
+    "shortDescription": "6.7\" AMOLED 144Hz · 50 MP + 12 MP + 10 MP",
+    "description": "Orbit Edge Fold Akıllı Telefon, 6.7\" amoled 144hz ve 50 mp + 12 mp + 10 mp özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "6.7\" AMOLED 144Hz",
+      "Kamera": "50 MP + 12 MP + 10 MP",
+      "Pil": "5500 mAh",
+      "Şarj": "120 W",
+      "Bağlantı": "5G, Wi-Fi 6, NFC"
+    },
+    "tags": [
+      "Akıllı Telefon",
+      "Orbit"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "128 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "256 GB",
+        "priceDelta": 2000
+      },
+      {
+        "id": "v3",
+        "label": "512 GB",
+        "priceDelta": 4500
+      }
+    ]
+  },
+  {
+    "id": "p081",
+    "slug": "helix-edge-mini-akilli-telefon",
+    "name": "Helix Edge Mini Akıllı Telefon",
+    "categoryId": "c08",
+    "brandId": "b06",
+    "price": 40199,
+    "oldPrice": 46099,
+    "rating": 4.1,
+    "reviewCount": 79,
+    "stock": 19,
+    "hue": 328,
+    "shortDescription": "6.5\" AMOLED 120Hz · 108 MP üçlü kamera",
+    "description": "Helix Edge Mini Akıllı Telefon, 6.5\" amoled 120hz ve 108 mp üçlü kamera özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "6.5\" AMOLED 120Hz",
+      "Kamera": "108 MP üçlü kamera",
+      "Pil": "4500 mAh",
+      "Şarj": "120 W",
+      "Bağlantı": "5G, Wi-Fi 6, NFC"
+    },
+    "tags": [
+      "Akıllı Telefon",
+      "Helix"
+    ],
+    "isNew": true,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "128 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "256 GB",
+        "priceDelta": 2000
+      },
+      {
+        "id": "v3",
+        "label": "512 GB",
+        "priceDelta": 4500
+      }
+    ]
+  },
+  {
+    "id": "p082",
+    "slug": "kryon-flux-12-akilli-telefon",
+    "name": "Kryon Flux 12 Akıllı Telefon",
+    "categoryId": "c08",
+    "brandId": "b07",
+    "price": 46599,
+    "oldPrice": 53099,
+    "rating": 4.6,
+    "reviewCount": 130,
+    "stock": 13,
+    "hue": 305,
+    "shortDescription": "6.7\" AMOLED 144Hz · 108 MP üçlü kamera",
+    "description": "Kryon Flux 12 Akıllı Telefon, 6.7\" amoled 144hz ve 108 mp üçlü kamera özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "6.7\" AMOLED 144Hz",
+      "Kamera": "108 MP üçlü kamera",
+      "Pil": "5500 mAh",
+      "Şarj": "33 W",
+      "Bağlantı": "5G, Wi-Fi 6, NFC"
+    },
+    "tags": [
+      "Akıllı Telefon",
+      "Kryon"
+    ],
+    "isNew": false,
+    "campaignId": "k01",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "128 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "256 GB",
+        "priceDelta": 2000
+      },
+      {
+        "id": "v3",
+        "label": "512 GB",
+        "priceDelta": 4500
+      }
+    ]
+  },
+  {
+    "id": "p083",
+    "slug": "zenith-flux-12-pro-akilli-telefon",
+    "name": "Zenith Flux 12 Pro Akıllı Telefon",
+    "categoryId": "c08",
+    "brandId": "b08",
+    "price": 45299,
+    "oldPrice": 52899,
+    "rating": 3.6,
+    "reviewCount": 235,
+    "stock": 29,
+    "hue": 321,
+    "shortDescription": "7.6\" Katlanabilir OLED · 108 MP üçlü kamera",
+    "description": "Zenith Flux 12 Pro Akıllı Telefon, 7.6\" katlanabilir oled ve 108 mp üçlü kamera özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "7.6\" Katlanabilir OLED",
+      "Kamera": "108 MP üçlü kamera",
+      "Pil": "5000 mAh",
+      "Şarj": "120 W",
+      "Bağlantı": "5G, Wi-Fi 6, NFC"
+    },
+    "tags": [
+      "Akıllı Telefon",
+      "Zenith"
+    ],
+    "isNew": false,
+    "campaignId": "k01",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "128 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "256 GB",
+        "priceDelta": 2000
+      },
+      {
+        "id": "v3",
+        "label": "512 GB",
+        "priceDelta": 4500
+      }
+    ]
+  },
+  {
+    "id": "p084",
+    "slug": "aero-wave-s-akilli-telefon",
+    "name": "Aero Wave S Akıllı Telefon",
+    "categoryId": "c08",
+    "brandId": "b01",
+    "price": 43499,
+    "oldPrice": null,
+    "rating": 5,
+    "reviewCount": 238,
+    "stock": 35,
+    "hue": 300,
+    "shortDescription": "7.6\" Katlanabilir OLED · 108 MP üçlü kamera",
+    "description": "Aero Wave S Akıllı Telefon, 7.6\" katlanabilir oled ve 108 mp üçlü kamera özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Ekran": "7.6\" Katlanabilir OLED",
+      "Kamera": "108 MP üçlü kamera",
+      "Pil": "5500 mAh",
+      "Şarj": "120 W",
+      "Bağlantı": "5G, Wi-Fi 6, NFC"
+    },
+    "tags": [
+      "Akıllı Telefon",
+      "Aero"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "128 GB",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "256 GB",
+        "priceDelta": 2000
+      },
+      {
+        "id": "v3",
+        "label": "512 GB",
+        "priceDelta": 4500
+      }
+    ]
+  },
+  {
+    "id": "p085",
+    "slug": "aero-mekanik-klavye-k1",
+    "name": "Aero Mekanik Klavye K1",
+    "categoryId": "c09",
+    "brandId": "b01",
+    "price": 1699,
+    "oldPrice": 1999,
+    "rating": 4.7,
+    "reviewCount": 60,
+    "stock": 25,
+    "hue": 35,
+    "shortDescription": "Bluetooth 5.2 · Beyaz arka ışık",
+    "description": "Aero Mekanik Klavye K1, bluetooth 5.2 ve beyaz arka ışık özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bağlantı": "Bluetooth 5.2",
+      "Aydınlatma": "Beyaz arka ışık",
+      "Uyumluluk": "Windows, macOS, Linux",
+      "Garanti": "2 yıl"
+    },
+    "tags": [
+      "Aksesuar",
+      "Aero"
+    ],
+    "isNew": false,
+    "campaignId": "k02",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Siyah",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "Beyaz",
+        "priceDelta": 0
+      },
+      {
+        "id": "v3",
+        "label": "Gece Mavisi",
+        "priceDelta": 100
+      }
+    ]
+  },
+  {
+    "id": "p086",
+    "slug": "pulse-mekanik-klavye-k3",
+    "name": "Pulse Mekanik Klavye K3",
+    "categoryId": "c09",
+    "brandId": "b02",
+    "price": 1899,
+    "oldPrice": null,
+    "rating": 4.4,
+    "reviewCount": 478,
+    "stock": 41,
+    "hue": 48,
+    "shortDescription": "Üçlü bağlantı · Beyaz arka ışık",
+    "description": "Pulse Mekanik Klavye K3, üçlü bağlantı ve beyaz arka ışık özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bağlantı": "Üçlü bağlantı",
+      "Aydınlatma": "Beyaz arka ışık",
+      "Uyumluluk": "Windows, macOS, Linux",
+      "Garanti": "2 yıl"
+    },
+    "tags": [
+      "Aksesuar",
+      "Pulse"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Siyah",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "Beyaz",
+        "priceDelta": 0
+      },
+      {
+        "id": "v3",
+        "label": "Gece Mavisi",
+        "priceDelta": 100
+      }
+    ]
+  },
+  {
+    "id": "p087",
+    "slug": "vertex-kablosuz-mouse-m2",
+    "name": "Vertex Kablosuz Mouse M2",
+    "categoryId": "c09",
+    "brandId": "b03",
+    "price": 1499,
+    "oldPrice": null,
+    "rating": 4.8,
+    "reviewCount": 315,
+    "stock": 6,
+    "hue": 33,
+    "shortDescription": "USB-C kablolu · RGB",
+    "description": "Vertex Kablosuz Mouse M2, usb-c kablolu ve rgb özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bağlantı": "USB-C kablolu",
+      "Aydınlatma": "RGB",
+      "Uyumluluk": "Windows, macOS, Linux",
+      "Garanti": "2 yıl"
+    },
+    "tags": [
+      "Aksesuar",
+      "Vertex"
+    ],
+    "isNew": true,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Siyah",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "Beyaz",
+        "priceDelta": 0
+      },
+      {
+        "id": "v3",
+        "label": "Gece Mavisi",
+        "priceDelta": 100
+      }
+    ]
+  },
+  {
+    "id": "p088",
+    "slug": "lumen-oyuncu-mouse-m7",
+    "name": "Lumen Oyuncu Mouse M7",
+    "categoryId": "c09",
+    "brandId": "b04",
+    "price": 2299,
+    "oldPrice": null,
+    "rating": 3.9,
+    "reviewCount": 384,
+    "stock": 59,
+    "hue": 31,
+    "shortDescription": "USB-C kablolu · RGB",
+    "description": "Lumen Oyuncu Mouse M7, usb-c kablolu ve rgb özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bağlantı": "USB-C kablolu",
+      "Aydınlatma": "RGB",
+      "Uyumluluk": "Windows, macOS, Linux",
+      "Garanti": "2 yıl"
+    },
+    "tags": [
+      "Aksesuar",
+      "Lumen"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Siyah",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "Beyaz",
+        "priceDelta": 0
+      },
+      {
+        "id": "v3",
+        "label": "Gece Mavisi",
+        "priceDelta": 100
+      }
+    ]
+  },
+  {
+    "id": "p089",
+    "slug": "orbit-mouse-pad-xl",
+    "name": "Orbit Mouse Pad XL",
+    "categoryId": "c09",
+    "brandId": "b05",
+    "price": 3699,
+    "oldPrice": null,
+    "rating": 4.7,
+    "reviewCount": 49,
+    "stock": 31,
+    "hue": 43,
+    "shortDescription": "2.4 GHz kablosuz · RGB",
+    "description": "Orbit Mouse Pad XL, 2.4 ghz kablosuz ve rgb özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bağlantı": "2.4 GHz kablosuz",
+      "Aydınlatma": "RGB",
+      "Uyumluluk": "Windows, macOS, Linux",
+      "Garanti": "2 yıl"
+    },
+    "tags": [
+      "Aksesuar",
+      "Orbit"
+    ],
+    "isNew": true,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Siyah",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "Beyaz",
+        "priceDelta": 0
+      },
+      {
+        "id": "v3",
+        "label": "Gece Mavisi",
+        "priceDelta": 100
+      }
+    ]
+  },
+  {
+    "id": "p090",
+    "slug": "helix-webcam-2k",
+    "name": "Helix Webcam 2K",
+    "categoryId": "c09",
+    "brandId": "b06",
+    "price": 3299,
+    "oldPrice": null,
+    "rating": 3.9,
+    "reviewCount": 207,
+    "stock": 31,
+    "hue": 38,
+    "shortDescription": "USB-C kablolu · Beyaz arka ışık",
+    "description": "Helix Webcam 2K, usb-c kablolu ve beyaz arka ışık özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bağlantı": "USB-C kablolu",
+      "Aydınlatma": "Beyaz arka ışık",
+      "Uyumluluk": "Windows, macOS, Linux",
+      "Garanti": "2 yıl"
+    },
+    "tags": [
+      "Aksesuar",
+      "Helix"
+    ],
+    "isNew": true,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Siyah",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "Beyaz",
+        "priceDelta": 0
+      },
+      {
+        "id": "v3",
+        "label": "Gece Mavisi",
+        "priceDelta": 100
+      }
+    ]
+  },
+  {
+    "id": "p091",
+    "slug": "kryon-usb-mikrofon",
+    "name": "Kryon USB Mikrofon",
+    "categoryId": "c09",
+    "brandId": "b07",
+    "price": 4599,
+    "oldPrice": 4999,
+    "rating": 3.9,
+    "reviewCount": 284,
+    "stock": 41,
+    "hue": 37,
+    "shortDescription": "Bluetooth 5.2 · RGB",
+    "description": "Kryon USB Mikrofon, bluetooth 5.2 ve rgb özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bağlantı": "Bluetooth 5.2",
+      "Aydınlatma": "RGB",
+      "Uyumluluk": "Windows, macOS, Linux",
+      "Garanti": "2 yıl"
+    },
+    "tags": [
+      "Aksesuar",
+      "Kryon"
+    ],
+    "isNew": false,
+    "campaignId": "k02",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Siyah",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "Beyaz",
+        "priceDelta": 0
+      },
+      {
+        "id": "v3",
+        "label": "Gece Mavisi",
+        "priceDelta": 100
+      }
+    ]
+  },
+  {
+    "id": "p092",
+    "slug": "zenith-dock-station-12-si-1-arada",
+    "name": "Zenith Dock Station 12’si 1 Arada",
+    "categoryId": "c09",
+    "brandId": "b08",
+    "price": 4999,
+    "oldPrice": 5799,
+    "rating": 4.5,
+    "reviewCount": 384,
+    "stock": 45,
+    "hue": 30,
+    "shortDescription": "2.4 GHz kablosuz · Beyaz arka ışık",
+    "description": "Zenith Dock Station 12’si 1 Arada, 2.4 ghz kablosuz ve beyaz arka ışık özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bağlantı": "2.4 GHz kablosuz",
+      "Aydınlatma": "Beyaz arka ışık",
+      "Uyumluluk": "Windows, macOS, Linux",
+      "Garanti": "2 yıl"
+    },
+    "tags": [
+      "Aksesuar",
+      "Zenith"
+    ],
+    "isNew": false,
+    "campaignId": "k02",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Siyah",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "Beyaz",
+        "priceDelta": 0
+      },
+      {
+        "id": "v3",
+        "label": "Gece Mavisi",
+        "priceDelta": 100
+      }
+    ]
+  },
+  {
+    "id": "p093",
+    "slug": "aero-oyuncu-koltugu",
+    "name": "Aero Oyuncu Koltuğu",
+    "categoryId": "c09",
+    "brandId": "b01",
+    "price": 4799,
+    "oldPrice": null,
+    "rating": 4.4,
+    "reviewCount": 189,
+    "stock": 0,
+    "hue": 54,
+    "shortDescription": "USB-C kablolu · RGB",
+    "description": "Aero Oyuncu Koltuğu, usb-c kablolu ve rgb özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bağlantı": "USB-C kablolu",
+      "Aydınlatma": "RGB",
+      "Uyumluluk": "Windows, macOS, Linux",
+      "Garanti": "2 yıl"
+    },
+    "tags": [
+      "Aksesuar",
+      "Aero"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Siyah",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "Beyaz",
+        "priceDelta": 0
+      },
+      {
+        "id": "v3",
+        "label": "Gece Mavisi",
+        "priceDelta": 100
+      }
+    ]
+  },
+  {
+    "id": "p094",
+    "slug": "pulse-kablosuz-klavye-mouse-seti",
+    "name": "Pulse Kablosuz Klavye Mouse Seti",
+    "categoryId": "c09",
+    "brandId": "b02",
+    "price": 4799,
+    "oldPrice": 5499,
+    "rating": 4.2,
+    "reviewCount": 356,
+    "stock": 0,
+    "hue": 44,
+    "shortDescription": "2.4 GHz kablosuz · Beyaz arka ışık",
+    "description": "Pulse Kablosuz Klavye Mouse Seti, 2.4 ghz kablosuz ve beyaz arka ışık özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bağlantı": "2.4 GHz kablosuz",
+      "Aydınlatma": "Beyaz arka ışık",
+      "Uyumluluk": "Windows, macOS, Linux",
+      "Garanti": "2 yıl"
+    },
+    "tags": [
+      "Aksesuar",
+      "Pulse"
+    ],
+    "isNew": true,
+    "campaignId": "k02",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Siyah",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "Beyaz",
+        "priceDelta": 0
+      },
+      {
+        "id": "v3",
+        "label": "Gece Mavisi",
+        "priceDelta": 100
+      }
+    ]
+  },
+  {
+    "id": "p095",
+    "slug": "pulse-kulaklik-h1",
+    "name": "Pulse Kulaklık H1",
+    "categoryId": "c10",
+    "brandId": "b02",
+    "price": 3899,
+    "oldPrice": null,
+    "rating": 4.8,
+    "reviewCount": 314,
+    "stock": 54,
+    "hue": 201,
+    "shortDescription": "Bluetooth 5.3 · Hibrit ANC",
+    "description": "Pulse Kulaklık H1, bluetooth 5.3 ve hibrit anc özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bağlantı": "Bluetooth 5.3",
+      "Gürültü Engelleme": "Hibrit ANC",
+      "Pil Ömrü": "40 saat",
+      "Su": "IPX5"
+    },
+    "tags": [
+      "Aksesuar",
+      "Pulse"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Siyah",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "Beyaz",
+        "priceDelta": 0
+      },
+      {
+        "id": "v3",
+        "label": "Gece Mavisi",
+        "priceDelta": 100
+      }
+    ]
+  },
+  {
+    "id": "p096",
+    "slug": "vertex-kulaklik-h3-pro",
+    "name": "Vertex Kulaklık H3 Pro",
+    "categoryId": "c10",
+    "brandId": "b03",
+    "price": 2499,
+    "oldPrice": 3099,
+    "rating": 4.9,
+    "reviewCount": 302,
+    "stock": 0,
+    "hue": 198,
+    "shortDescription": "3.5 mm kablolu · Hibrit ANC",
+    "description": "Vertex Kulaklık H3 Pro, 3.5 mm kablolu ve hibrit anc özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bağlantı": "3.5 mm kablolu",
+      "Gürültü Engelleme": "Hibrit ANC",
+      "Pil Ömrü": "40 saat",
+      "Su": "IPX4"
+    },
+    "tags": [
+      "Aksesuar",
+      "Vertex"
+    ],
+    "isNew": false,
+    "campaignId": "k01",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Siyah",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "Beyaz",
+        "priceDelta": 0
+      },
+      {
+        "id": "v3",
+        "label": "Gece Mavisi",
+        "priceDelta": 100
+      }
+    ]
+  },
+  {
+    "id": "p097",
+    "slug": "lumen-tws-buds-2",
+    "name": "Lumen TWS Buds 2",
+    "categoryId": "c10",
+    "brandId": "b04",
+    "price": 4299,
+    "oldPrice": null,
+    "rating": 4.9,
+    "reviewCount": 80,
+    "stock": 0,
+    "hue": 190,
+    "shortDescription": "3.5 mm kablolu · Pasif",
+    "description": "Lumen TWS Buds 2, 3.5 mm kablolu ve pasif özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bağlantı": "3.5 mm kablolu",
+      "Gürültü Engelleme": "Pasif",
+      "Pil Ömrü": "60 saat",
+      "Su": "IPX4"
+    },
+    "tags": [
+      "Aksesuar",
+      "Lumen"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Siyah",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "Beyaz",
+        "priceDelta": 0
+      },
+      {
+        "id": "v3",
+        "label": "Gece Mavisi",
+        "priceDelta": 100
+      }
+    ]
+  },
+  {
+    "id": "p098",
+    "slug": "orbit-tws-buds-pro",
+    "name": "Orbit TWS Buds Pro",
+    "categoryId": "c10",
+    "brandId": "b05",
+    "price": 5299,
+    "oldPrice": 5899,
+    "rating": 4.2,
+    "reviewCount": 13,
+    "stock": 16,
+    "hue": 181,
+    "shortDescription": "2.4 GHz + Bluetooth · Aktif",
+    "description": "Orbit TWS Buds Pro, 2.4 ghz + bluetooth ve aktif özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bağlantı": "2.4 GHz + Bluetooth",
+      "Gürültü Engelleme": "Aktif",
+      "Pil Ömrü": "24 saat",
+      "Su": "IPX4"
+    },
+    "tags": [
+      "Aksesuar",
+      "Orbit"
+    ],
+    "isNew": false,
+    "campaignId": "k01",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Siyah",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "Beyaz",
+        "priceDelta": 0
+      },
+      {
+        "id": "v3",
+        "label": "Gece Mavisi",
+        "priceDelta": 100
+      }
+    ]
+  },
+  {
+    "id": "p099",
+    "slug": "helix-soundbar-s2",
+    "name": "Helix Soundbar S2",
+    "categoryId": "c10",
+    "brandId": "b06",
+    "price": 7099,
+    "oldPrice": 7999,
+    "rating": 3.7,
+    "reviewCount": 314,
+    "stock": 37,
+    "hue": 188,
+    "shortDescription": "3.5 mm kablolu · Aktif",
+    "description": "Helix Soundbar S2, 3.5 mm kablolu ve aktif özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bağlantı": "3.5 mm kablolu",
+      "Gürültü Engelleme": "Aktif",
+      "Pil Ömrü": "60 saat",
+      "Su": "Yok"
+    },
+    "tags": [
+      "Aksesuar",
+      "Helix"
+    ],
+    "isNew": false,
+    "campaignId": "k01",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Siyah",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "Beyaz",
+        "priceDelta": 0
+      },
+      {
+        "id": "v3",
+        "label": "Gece Mavisi",
+        "priceDelta": 100
+      }
+    ]
+  },
+  {
+    "id": "p100",
+    "slug": "kryon-bluetooth-hoparlor-bt5",
+    "name": "Kryon Bluetooth Hoparlör BT5",
+    "categoryId": "c10",
+    "brandId": "b07",
+    "price": 5699,
+    "oldPrice": 6999,
+    "rating": 3.8,
+    "reviewCount": 311,
+    "stock": 0,
+    "hue": 174,
+    "shortDescription": "Bluetooth 5.3 · Aktif",
+    "description": "Kryon Bluetooth Hoparlör BT5, bluetooth 5.3 ve aktif özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bağlantı": "Bluetooth 5.3",
+      "Gürültü Engelleme": "Aktif",
+      "Pil Ömrü": "40 saat",
+      "Su": "IPX5"
+    },
+    "tags": [
+      "Aksesuar",
+      "Kryon"
+    ],
+    "isNew": false,
+    "campaignId": "k01",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Siyah",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "Beyaz",
+        "priceDelta": 0
+      },
+      {
+        "id": "v3",
+        "label": "Gece Mavisi",
+        "priceDelta": 100
+      }
+    ]
+  },
+  {
+    "id": "p101",
+    "slug": "zenith-oyuncu-kulaklik-g7",
+    "name": "Zenith Oyuncu Kulaklık G7",
+    "categoryId": "c10",
+    "brandId": "b08",
+    "price": 8499,
+    "oldPrice": 10099,
+    "rating": 4,
+    "reviewCount": 144,
+    "stock": 12,
+    "hue": 181,
+    "shortDescription": "3.5 mm kablolu · Aktif",
+    "description": "Zenith Oyuncu Kulaklık G7, 3.5 mm kablolu ve aktif özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bağlantı": "3.5 mm kablolu",
+      "Gürültü Engelleme": "Aktif",
+      "Pil Ömrü": "40 saat",
+      "Su": "IPX7"
+    },
+    "tags": [
+      "Aksesuar",
+      "Zenith"
+    ],
+    "isNew": false,
+    "campaignId": "k01",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Siyah",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "Beyaz",
+        "priceDelta": 0
+      },
+      {
+        "id": "v3",
+        "label": "Gece Mavisi",
+        "priceDelta": 100
+      }
+    ]
+  },
+  {
+    "id": "p102",
+    "slug": "aero-kablosuz-kulaklik-w3",
+    "name": "Aero Kablosuz Kulaklık W3",
+    "categoryId": "c10",
+    "brandId": "b01",
+    "price": 9799,
+    "oldPrice": 10899,
+    "rating": 3.9,
+    "reviewCount": 78,
+    "stock": 27,
+    "hue": 196,
+    "shortDescription": "2.4 GHz + Bluetooth · Aktif",
+    "description": "Aero Kablosuz Kulaklık W3, 2.4 ghz + bluetooth ve aktif özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bağlantı": "2.4 GHz + Bluetooth",
+      "Gürültü Engelleme": "Aktif",
+      "Pil Ömrü": "40 saat",
+      "Su": "IPX7"
+    },
+    "tags": [
+      "Aksesuar",
+      "Aero"
+    ],
+    "isNew": false,
+    "campaignId": "k01",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Siyah",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "Beyaz",
+        "priceDelta": 0
+      },
+      {
+        "id": "v3",
+        "label": "Gece Mavisi",
+        "priceDelta": 100
+      }
+    ]
+  },
+  {
+    "id": "p103",
+    "slug": "pulse-studyo-kulaklik",
+    "name": "Pulse Stüdyo Kulaklık",
+    "categoryId": "c10",
+    "brandId": "b02",
+    "price": 10599,
+    "oldPrice": null,
+    "rating": 4.3,
+    "reviewCount": 425,
+    "stock": 60,
+    "hue": 173,
+    "shortDescription": "2.4 GHz + Bluetooth · Aktif",
+    "description": "Pulse Stüdyo Kulaklık, 2.4 ghz + bluetooth ve aktif özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bağlantı": "2.4 GHz + Bluetooth",
+      "Gürültü Engelleme": "Aktif",
+      "Pil Ömrü": "60 saat",
+      "Su": "IPX5"
+    },
+    "tags": [
+      "Aksesuar",
+      "Pulse"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Siyah",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "Beyaz",
+        "priceDelta": 0
+      },
+      {
+        "id": "v3",
+        "label": "Gece Mavisi",
+        "priceDelta": 100
+      }
+    ]
+  },
+  {
+    "id": "p104",
+    "slug": "vertex-mini-hoparlor",
+    "name": "Vertex Mini Hoparlör",
+    "categoryId": "c10",
+    "brandId": "b03",
+    "price": 9999,
+    "oldPrice": null,
+    "rating": 3.8,
+    "reviewCount": 381,
+    "stock": 10,
+    "hue": 177,
+    "shortDescription": "2.4 GHz + Bluetooth · Hibrit ANC",
+    "description": "Vertex Mini Hoparlör, 2.4 ghz + bluetooth ve hibrit anc özellikleriyle günlük kullanımdan yoğun iş yüklerine kadar çok yönlü bir deneyim sunar. Bu ürün, eğitim amaçlı örnek veri olarak üretilmiştir ve gerçek bir ürünü temsil etmez.",
+    "specs": {
+      "Bağlantı": "2.4 GHz + Bluetooth",
+      "Gürültü Engelleme": "Hibrit ANC",
+      "Pil Ömrü": "40 saat",
+      "Su": "IPX5"
+    },
+    "tags": [
+      "Aksesuar",
+      "Vertex"
+    ],
+    "isNew": false,
+    "campaignId": null,
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Siyah",
+        "priceDelta": 0
+      },
+      {
+        "id": "v2",
+        "label": "Beyaz",
+        "priceDelta": 0
+      },
+      {
+        "id": "v3",
+        "label": "Gece Mavisi",
+        "priceDelta": 100
+      }
+    ]
+  }
+]

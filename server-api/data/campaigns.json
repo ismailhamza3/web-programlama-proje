@@ -1,0 +1,42 @@
+[
+  {
+    "id": "k01",
+    "slug": "yilbasi-indirimleri",
+    "title": "Yılbaşı İndirimleri",
+    "subtitle": "Seçili ürünlerde %25’e varan fırsatlar",
+    "description": "Yeni yıla yeni teknolojiyle girin. Seçili dizüstü, monitör ve aksesuarlarda sezonun en iyi fiyatları.",
+    "discountLabel": "%25’e varan",
+    "hue": 350,
+    "endsAt": "2027-01-05T23:59:00"
+  },
+  {
+    "id": "k02",
+    "slug": "oyuncu-haftasi",
+    "title": "Oyuncu Haftası",
+    "subtitle": "Oyun bilgisayarı ve ekipmanlarında özel fiyatlar",
+    "description": "Oyun dizüstüleri, ekran kartları ve oyuncu çevre birimlerinde haftaya özel avantajlar.",
+    "discountLabel": "%20’ye varan",
+    "hue": 280,
+    "endsAt": "2027-01-12T23:59:00"
+  },
+  {
+    "id": "k03",
+    "slug": "ogrenci-firsati",
+    "title": "Öğrenci Fırsatı",
+    "subtitle": "Dizüstü bilgisayarlarda öğrenciye özel",
+    "description": "Öğrenci belgesiyle seçili dizüstü bilgisayarlarda ek avantajlar ve taksit seçenekleri.",
+    "discountLabel": "%15’e varan",
+    "hue": 200,
+    "endsAt": "2027-02-01T23:59:00"
+  },
+  {
+    "id": "k04",
+    "slug": "super-monitor",
+    "title": "Süper Monitör Günleri",
+    "subtitle": "Geniş ve hızlı monitörlerde indirim",
+    "description": "Ofis, tasarım ve oyun monitörlerinde stoklarla sınırlı özel fiyatlar.",
+    "discountLabel": "%18’e varan",
+    "hue": 170,
+    "endsAt": "2027-01-20T23:59:00"
+  }
+]

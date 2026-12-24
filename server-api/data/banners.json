@@ -1,0 +1,38 @@
+[
+  {
+    "id": "n1",
+    "title": "Yılbaşı İndirimleri Başladı",
+    "subtitle": "Seçili ürünlerde %25’e varan indirim ve 12 aya varan taksit",
+    "cta": "Fırsatları Gör",
+    "link": "/campaigns/yilbasi-indirimleri",
+    "hue": 350,
+    "hue2": 20
+  },
+  {
+    "id": "n2",
+    "title": "Yeni Nesil Oyun Dizüstüleri",
+    "subtitle": "Yüksek yenileme hızı ve güçlü soğutma ile kesintisiz oyun",
+    "cta": "Oyun Bilgisayarları",
+    "link": "/category/oyun-bilgisayarlari",
+    "hue": 280,
+    "hue2": 330
+  },
+  {
+    "id": "n3",
+    "title": "Süper Monitör Günleri",
+    "subtitle": "Geniş ekran, net görüntü: monitörlerde kaçırılmayacak fiyatlar",
+    "cta": "Monitörleri İncele",
+    "link": "/campaigns/super-monitor",
+    "hue": 175,
+    "hue2": 210
+  },
+  {
+    "id": "n4",
+    "title": "Öğrenciye Özel Avantajlar",
+    "subtitle": "Hafif ve uzun pil ömürlü dizüstüler öğrenci fırsatıyla",
+    "cta": "Dizüstüleri Gör",
+    "link": "/campaigns/ogrenci-firsati",
+    "hue": 205,
+    "hue2": 245
+  }
+]

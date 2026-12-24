@@ -1,0 +1,58 @@
+[
+  {
+    "id": "b01",
+    "slug": "aero",
+    "name": "Aero",
+    "tagline": "Hafif. Hızlı. Her yerde.",
+    "hue": 200
+  },
+  {
+    "id": "b02",
+    "slug": "pulse",
+    "name": "Pulse",
+    "tagline": "Oyunun ritmini yakala.",
+    "hue": 350
+  },
+  {
+    "id": "b03",
+    "slug": "vertex",
+    "name": "Vertex",
+    "tagline": "Profesyoneller için güç.",
+    "hue": 250
+  },
+  {
+    "id": "b04",
+    "slug": "lumen",
+    "name": "Lumen",
+    "tagline": "Net görüntü, canlı renkler.",
+    "hue": 170
+  },
+  {
+    "id": "b05",
+    "slug": "orbit",
+    "name": "Orbit",
+    "tagline": "Bağlantının merkezi.",
+    "hue": 215
+  },
+  {
+    "id": "b06",
+    "slug": "helix",
+    "name": "Helix",
+    "tagline": "Akıllı, zarif, kesintisiz.",
+    "hue": 310
+  },
+  {
+    "id": "b07",
+    "slug": "kryon",
+    "name": "Kryon",
+    "tagline": "Soğuk kafa, sıcak performans.",
+    "hue": 30
+  },
+  {
+    "id": "b08",
+    "slug": "zenith",
+    "name": "Zenith",
+    "tagline": "Zirveye giden yol.",
+    "hue": 140
+  }
+]

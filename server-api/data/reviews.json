@@ -1,0 +1,965 @@
+[
+  {
+    "id": "r0001",
+    "productId": "p001",
+    "author": "Gizem R.",
+    "rating": 5,
+    "title": "Hızlı kargo, sağlam paket",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-10-22T10:00:00"
+  },
+  {
+    "id": "r0002",
+    "productId": "p001",
+    "author": "Emre B.",
+    "rating": 4,
+    "title": "Fiyatına göre çok iyi",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-08-25T10:00:00"
+  },
+  {
+    "id": "r0003",
+    "productId": "p002",
+    "author": "Burak S.",
+    "rating": 3,
+    "title": "Hızlı kargo, sağlam paket",
+    "comment": "Birkaç haftadır kullanıyorum, şimdiye kadar hiçbir sorun yaşamadım. Kurulum çok kolaydı.",
+    "createdAt": "2026-11-02T10:00:00"
+  },
+  {
+    "id": "r0004",
+    "productId": "p003",
+    "author": "Gizem R.",
+    "rating": 4,
+    "title": "Beklentimi karşıladı",
+    "comment": "Paketleme özenliydi, ürün sorunsuz ulaştı. Teşekkürler.",
+    "createdAt": "2026-09-10T10:00:00"
+  },
+  {
+    "id": "r0005",
+    "productId": "p003",
+    "author": "Gizem R.",
+    "rating": 3,
+    "title": "Biraz pahalı ama değer",
+    "comment": "Fiyat performans açısından rakiplerine göre bir adım önde. Memnun kaldım.",
+    "createdAt": "2026-09-22T10:00:00"
+  },
+  {
+    "id": "r0006",
+    "productId": "p005",
+    "author": "Burak S.",
+    "rating": 4,
+    "title": "Performans harika",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-11-07T10:00:00"
+  },
+  {
+    "id": "r0007",
+    "productId": "p006",
+    "author": "Emre B.",
+    "rating": 4,
+    "title": "Biraz pahalı ama değer",
+    "comment": "Tasarımı sade ve şık. Eksi yönü yok denecek kadar az.",
+    "createdAt": "2026-08-24T10:00:00"
+  },
+  {
+    "id": "r0008",
+    "productId": "p006",
+    "author": "Gizem R.",
+    "rating": 5,
+    "title": "Kullanımı çok rahat",
+    "comment": "Birkaç haftadır kullanıyorum, şimdiye kadar hiçbir sorun yaşamadım. Kurulum çok kolaydı.",
+    "createdAt": "2026-11-21T10:00:00"
+  },
+  {
+    "id": "r0009",
+    "productId": "p009",
+    "author": "Deniz Ö.",
+    "rating": 3,
+    "title": "Tavsiye ederim",
+    "comment": "Paketleme özenliydi, ürün sorunsuz ulaştı. Teşekkürler.",
+    "createdAt": "2026-09-22T10:00:00"
+  },
+  {
+    "id": "r0010",
+    "productId": "p009",
+    "author": "Can T.",
+    "rating": 4,
+    "title": "Performans harika",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-11-19T10:00:00"
+  },
+  {
+    "id": "r0011",
+    "productId": "p011",
+    "author": "Zeynep A.",
+    "rating": 3,
+    "title": "Tavsiye ederim",
+    "comment": "Tasarımı sade ve şık. Eksi yönü yok denecek kadar az.",
+    "createdAt": "2026-10-06T10:00:00"
+  },
+  {
+    "id": "r0012",
+    "productId": "p011",
+    "author": "Can T.",
+    "rating": 4,
+    "title": "Fiyatına göre çok iyi",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-08-06T10:00:00"
+  },
+  {
+    "id": "r0013",
+    "productId": "p013",
+    "author": "Selin M.",
+    "rating": 4,
+    "title": "Hızlı kargo, sağlam paket",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-09-25T10:00:00"
+  },
+  {
+    "id": "r0014",
+    "productId": "p014",
+    "author": "Burak S.",
+    "rating": 5,
+    "title": "Biraz pahalı ama değer",
+    "comment": "Kalite hissi çok iyi. Kutudan çıkar çıkmaz kullanıma hazırdı.",
+    "createdAt": "2026-08-07T10:00:00"
+  },
+  {
+    "id": "r0015",
+    "productId": "p014",
+    "author": "Zeynep A.",
+    "rating": 3,
+    "title": "Beklentimi karşıladı",
+    "comment": "Paketleme özenliydi, ürün sorunsuz ulaştı. Teşekkürler.",
+    "createdAt": "2026-09-07T10:00:00"
+  },
+  {
+    "id": "r0016",
+    "productId": "p018",
+    "author": "Ayşe K.",
+    "rating": 4,
+    "title": "Hızlı kargo, sağlam paket",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-11-02T10:00:00"
+  },
+  {
+    "id": "r0017",
+    "productId": "p018",
+    "author": "Mehmet D.",
+    "rating": 3,
+    "title": "Performans harika",
+    "comment": "Fiyat performans açısından rakiplerine göre bir adım önde. Memnun kaldım.",
+    "createdAt": "2026-10-27T10:00:00"
+  },
+  {
+    "id": "r0018",
+    "productId": "p018",
+    "author": "Can T.",
+    "rating": 4,
+    "title": "Tavsiye ederim",
+    "comment": "Tasarımı sade ve şık. Eksi yönü yok denecek kadar az.",
+    "createdAt": "2026-08-15T10:00:00"
+  },
+  {
+    "id": "r0019",
+    "productId": "p019",
+    "author": "Gizem R.",
+    "rating": 3,
+    "title": "Biraz pahalı ama değer",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-10-20T10:00:00"
+  },
+  {
+    "id": "r0020",
+    "productId": "p019",
+    "author": "Burak S.",
+    "rating": 4,
+    "title": "Performans harika",
+    "comment": "Birkaç haftadır kullanıyorum, şimdiye kadar hiçbir sorun yaşamadım. Kurulum çok kolaydı.",
+    "createdAt": "2026-11-15T10:00:00"
+  },
+  {
+    "id": "r0021",
+    "productId": "p019",
+    "author": "Gizem R.",
+    "rating": 5,
+    "title": "Biraz pahalı ama değer",
+    "comment": "Tasarımı sade ve şık. Eksi yönü yok denecek kadar az.",
+    "createdAt": "2026-11-13T10:00:00"
+  },
+  {
+    "id": "r0022",
+    "productId": "p020",
+    "author": "Elif Y.",
+    "rating": 3,
+    "title": "Fiyatına göre çok iyi",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-10-07T10:00:00"
+  },
+  {
+    "id": "r0023",
+    "productId": "p020",
+    "author": "Mehmet D.",
+    "rating": 3,
+    "title": "Kullanımı çok rahat",
+    "comment": "Tasarımı sade ve şık. Eksi yönü yok denecek kadar az.",
+    "createdAt": "2026-09-14T10:00:00"
+  },
+  {
+    "id": "r0024",
+    "productId": "p021",
+    "author": "Emre B.",
+    "rating": 4,
+    "title": "Tavsiye ederim",
+    "comment": "Paketleme özenliydi, ürün sorunsuz ulaştı. Teşekkürler.",
+    "createdAt": "2026-08-09T10:00:00"
+  },
+  {
+    "id": "r0025",
+    "productId": "p021",
+    "author": "Gizem R.",
+    "rating": 3,
+    "title": "Fiyatına göre çok iyi",
+    "comment": "Tasarımı sade ve şık. Eksi yönü yok denecek kadar az.",
+    "createdAt": "2026-08-03T10:00:00"
+  },
+  {
+    "id": "r0026",
+    "productId": "p022",
+    "author": "Gizem R.",
+    "rating": 4,
+    "title": "Beklentimi karşıladı",
+    "comment": "Fiyat performans açısından rakiplerine göre bir adım önde. Memnun kaldım.",
+    "createdAt": "2026-08-02T10:00:00"
+  },
+  {
+    "id": "r0027",
+    "productId": "p022",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "title": "Beklentimi karşıladı",
+    "comment": "Fiyat performans açısından rakiplerine göre bir adım önde. Memnun kaldım.",
+    "createdAt": "2026-09-24T10:00:00"
+  },
+  {
+    "id": "r0028",
+    "productId": "p022",
+    "author": "Ayşe K.",
+    "rating": 4,
+    "title": "Performans harika",
+    "comment": "Kalite hissi çok iyi. Kutudan çıkar çıkmaz kullanıma hazırdı.",
+    "createdAt": "2026-08-07T10:00:00"
+  },
+  {
+    "id": "r0029",
+    "productId": "p023",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "title": "Kullanımı çok rahat",
+    "comment": "Fiyat performans açısından rakiplerine göre bir adım önde. Memnun kaldım.",
+    "createdAt": "2026-10-05T10:00:00"
+  },
+  {
+    "id": "r0030",
+    "productId": "p026",
+    "author": "Selin M.",
+    "rating": 5,
+    "title": "Beklentimi karşıladı",
+    "comment": "Fiyat performans açısından rakiplerine göre bir adım önde. Memnun kaldım.",
+    "createdAt": "2026-08-07T10:00:00"
+  },
+  {
+    "id": "r0031",
+    "productId": "p029",
+    "author": "Deniz Ö.",
+    "rating": 4,
+    "title": "Kullanımı çok rahat",
+    "comment": "Tasarımı sade ve şık. Eksi yönü yok denecek kadar az.",
+    "createdAt": "2026-10-06T10:00:00"
+  },
+  {
+    "id": "r0032",
+    "productId": "p029",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "title": "Fiyatına göre çok iyi",
+    "comment": "Tasarımı sade ve şık. Eksi yönü yok denecek kadar az.",
+    "createdAt": "2026-10-11T10:00:00"
+  },
+  {
+    "id": "r0033",
+    "productId": "p030",
+    "author": "Ayşe K.",
+    "rating": 5,
+    "title": "Beklentimi karşıladı",
+    "comment": "Tasarımı sade ve şık. Eksi yönü yok denecek kadar az.",
+    "createdAt": "2026-10-24T10:00:00"
+  },
+  {
+    "id": "r0034",
+    "productId": "p030",
+    "author": "Selin M.",
+    "rating": 4,
+    "title": "Hızlı kargo, sağlam paket",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-08-26T10:00:00"
+  },
+  {
+    "id": "r0035",
+    "productId": "p030",
+    "author": "Can T.",
+    "rating": 3,
+    "title": "Tavsiye ederim",
+    "comment": "Kalite hissi çok iyi. Kutudan çıkar çıkmaz kullanıma hazırdı.",
+    "createdAt": "2026-08-23T10:00:00"
+  },
+  {
+    "id": "r0036",
+    "productId": "p032",
+    "author": "Gizem R.",
+    "rating": 4,
+    "title": "Fiyatına göre çok iyi",
+    "comment": "Birkaç haftadır kullanıyorum, şimdiye kadar hiçbir sorun yaşamadım. Kurulum çok kolaydı.",
+    "createdAt": "2026-10-02T10:00:00"
+  },
+  {
+    "id": "r0037",
+    "productId": "p032",
+    "author": "Elif Y.",
+    "rating": 5,
+    "title": "Tavsiye ederim",
+    "comment": "Birkaç haftadır kullanıyorum, şimdiye kadar hiçbir sorun yaşamadım. Kurulum çok kolaydı.",
+    "createdAt": "2026-10-21T10:00:00"
+  },
+  {
+    "id": "r0038",
+    "productId": "p033",
+    "author": "Elif Y.",
+    "rating": 5,
+    "title": "Biraz pahalı ama değer",
+    "comment": "Fiyat performans açısından rakiplerine göre bir adım önde. Memnun kaldım.",
+    "createdAt": "2026-11-16T10:00:00"
+  },
+  {
+    "id": "r0039",
+    "productId": "p033",
+    "author": "Selin M.",
+    "rating": 4,
+    "title": "Kullanımı çok rahat",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-09-10T10:00:00"
+  },
+  {
+    "id": "r0040",
+    "productId": "p034",
+    "author": "Can T.",
+    "rating": 4,
+    "title": "Tavsiye ederim",
+    "comment": "Fiyat performans açısından rakiplerine göre bir adım önde. Memnun kaldım.",
+    "createdAt": "2026-11-10T10:00:00"
+  },
+  {
+    "id": "r0041",
+    "productId": "p034",
+    "author": "Deniz Ö.",
+    "rating": 4,
+    "title": "Tavsiye ederim",
+    "comment": "Paketleme özenliydi, ürün sorunsuz ulaştı. Teşekkürler.",
+    "createdAt": "2026-09-22T10:00:00"
+  },
+  {
+    "id": "r0042",
+    "productId": "p036",
+    "author": "Can T.",
+    "rating": 4,
+    "title": "Biraz pahalı ama değer",
+    "comment": "Paketleme özenliydi, ürün sorunsuz ulaştı. Teşekkürler.",
+    "createdAt": "2026-10-02T10:00:00"
+  },
+  {
+    "id": "r0043",
+    "productId": "p036",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "title": "Biraz pahalı ama değer",
+    "comment": "Kalite hissi çok iyi. Kutudan çıkar çıkmaz kullanıma hazırdı.",
+    "createdAt": "2026-11-18T10:00:00"
+  },
+  {
+    "id": "r0044",
+    "productId": "p038",
+    "author": "Mehmet D.",
+    "rating": 4,
+    "title": "Hızlı kargo, sağlam paket",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-09-05T10:00:00"
+  },
+  {
+    "id": "r0045",
+    "productId": "p038",
+    "author": "Emre B.",
+    "rating": 5,
+    "title": "Performans harika",
+    "comment": "Kalite hissi çok iyi. Kutudan çıkar çıkmaz kullanıma hazırdı.",
+    "createdAt": "2026-09-17T10:00:00"
+  },
+  {
+    "id": "r0046",
+    "productId": "p038",
+    "author": "Elif Y.",
+    "rating": 4,
+    "title": "Beklentimi karşıladı",
+    "comment": "Tasarımı sade ve şık. Eksi yönü yok denecek kadar az.",
+    "createdAt": "2026-10-09T10:00:00"
+  },
+  {
+    "id": "r0047",
+    "productId": "p039",
+    "author": "Burak S.",
+    "rating": 4,
+    "title": "Fiyatına göre çok iyi",
+    "comment": "Paketleme özenliydi, ürün sorunsuz ulaştı. Teşekkürler.",
+    "createdAt": "2026-08-04T10:00:00"
+  },
+  {
+    "id": "r0048",
+    "productId": "p041",
+    "author": "Emre B.",
+    "rating": 4,
+    "title": "Beklentimi karşıladı",
+    "comment": "Birkaç haftadır kullanıyorum, şimdiye kadar hiçbir sorun yaşamadım. Kurulum çok kolaydı.",
+    "createdAt": "2026-10-07T10:00:00"
+  },
+  {
+    "id": "r0049",
+    "productId": "p041",
+    "author": "Burak S.",
+    "rating": 3,
+    "title": "Biraz pahalı ama değer",
+    "comment": "Paketleme özenliydi, ürün sorunsuz ulaştı. Teşekkürler.",
+    "createdAt": "2026-10-03T10:00:00"
+  },
+  {
+    "id": "r0050",
+    "productId": "p041",
+    "author": "Selin M.",
+    "rating": 4,
+    "title": "Tavsiye ederim",
+    "comment": "Paketleme özenliydi, ürün sorunsuz ulaştı. Teşekkürler.",
+    "createdAt": "2026-11-06T10:00:00"
+  },
+  {
+    "id": "r0051",
+    "productId": "p043",
+    "author": "Ayşe K.",
+    "rating": 3,
+    "title": "Fiyatına göre çok iyi",
+    "comment": "Kalite hissi çok iyi. Kutudan çıkar çıkmaz kullanıma hazırdı.",
+    "createdAt": "2026-10-06T10:00:00"
+  },
+  {
+    "id": "r0052",
+    "productId": "p044",
+    "author": "Can T.",
+    "rating": 4,
+    "title": "Performans harika",
+    "comment": "Paketleme özenliydi, ürün sorunsuz ulaştı. Teşekkürler.",
+    "createdAt": "2026-09-05T10:00:00"
+  },
+  {
+    "id": "r0053",
+    "productId": "p044",
+    "author": "Burak S.",
+    "rating": 5,
+    "title": "Hızlı kargo, sağlam paket",
+    "comment": "Birkaç haftadır kullanıyorum, şimdiye kadar hiçbir sorun yaşamadım. Kurulum çok kolaydı.",
+    "createdAt": "2026-11-10T10:00:00"
+  },
+  {
+    "id": "r0054",
+    "productId": "p045",
+    "author": "Ayşe K.",
+    "rating": 5,
+    "title": "Performans harika",
+    "comment": "Kalite hissi çok iyi. Kutudan çıkar çıkmaz kullanıma hazırdı.",
+    "createdAt": "2026-10-14T10:00:00"
+  },
+  {
+    "id": "r0055",
+    "productId": "p047",
+    "author": "Ayşe K.",
+    "rating": 4,
+    "title": "Fiyatına göre çok iyi",
+    "comment": "Birkaç haftadır kullanıyorum, şimdiye kadar hiçbir sorun yaşamadım. Kurulum çok kolaydı.",
+    "createdAt": "2026-11-27T10:00:00"
+  },
+  {
+    "id": "r0056",
+    "productId": "p047",
+    "author": "Mehmet D.",
+    "rating": 4,
+    "title": "Performans harika",
+    "comment": "Kalite hissi çok iyi. Kutudan çıkar çıkmaz kullanıma hazırdı.",
+    "createdAt": "2026-09-13T10:00:00"
+  },
+  {
+    "id": "r0057",
+    "productId": "p047",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "title": "Beklentimi karşıladı",
+    "comment": "Birkaç haftadır kullanıyorum, şimdiye kadar hiçbir sorun yaşamadım. Kurulum çok kolaydı.",
+    "createdAt": "2026-08-09T10:00:00"
+  },
+  {
+    "id": "r0058",
+    "productId": "p050",
+    "author": "Elif Y.",
+    "rating": 4,
+    "title": "Tavsiye ederim",
+    "comment": "Paketleme özenliydi, ürün sorunsuz ulaştı. Teşekkürler.",
+    "createdAt": "2026-10-21T10:00:00"
+  },
+  {
+    "id": "r0059",
+    "productId": "p050",
+    "author": "Can T.",
+    "rating": 3,
+    "title": "Kullanımı çok rahat",
+    "comment": "Fiyat performans açısından rakiplerine göre bir adım önde. Memnun kaldım.",
+    "createdAt": "2026-11-01T10:00:00"
+  },
+  {
+    "id": "r0060",
+    "productId": "p050",
+    "author": "Ayşe K.",
+    "rating": 5,
+    "title": "Fiyatına göre çok iyi",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-11-07T10:00:00"
+  },
+  {
+    "id": "r0061",
+    "productId": "p052",
+    "author": "Mehmet D.",
+    "rating": 4,
+    "title": "Kullanımı çok rahat",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-10-05T10:00:00"
+  },
+  {
+    "id": "r0062",
+    "productId": "p057",
+    "author": "Burak S.",
+    "rating": 5,
+    "title": "Kullanımı çok rahat",
+    "comment": "Kalite hissi çok iyi. Kutudan çıkar çıkmaz kullanıma hazırdı.",
+    "createdAt": "2026-10-18T10:00:00"
+  },
+  {
+    "id": "r0063",
+    "productId": "p057",
+    "author": "Selin M.",
+    "rating": 4,
+    "title": "Kullanımı çok rahat",
+    "comment": "Kalite hissi çok iyi. Kutudan çıkar çıkmaz kullanıma hazırdı.",
+    "createdAt": "2026-10-19T10:00:00"
+  },
+  {
+    "id": "r0064",
+    "productId": "p057",
+    "author": "Emre B.",
+    "rating": 5,
+    "title": "Beklentimi karşıladı",
+    "comment": "Tasarımı sade ve şık. Eksi yönü yok denecek kadar az.",
+    "createdAt": "2026-09-11T10:00:00"
+  },
+  {
+    "id": "r0065",
+    "productId": "p061",
+    "author": "Can T.",
+    "rating": 4,
+    "title": "Performans harika",
+    "comment": "Paketleme özenliydi, ürün sorunsuz ulaştı. Teşekkürler.",
+    "createdAt": "2026-08-11T10:00:00"
+  },
+  {
+    "id": "r0066",
+    "productId": "p061",
+    "author": "Deniz Ö.",
+    "rating": 4,
+    "title": "Hızlı kargo, sağlam paket",
+    "comment": "Fiyat performans açısından rakiplerine göre bir adım önde. Memnun kaldım.",
+    "createdAt": "2026-10-18T10:00:00"
+  },
+  {
+    "id": "r0067",
+    "productId": "p061",
+    "author": "Can T.",
+    "rating": 4,
+    "title": "Kullanımı çok rahat",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-10-03T10:00:00"
+  },
+  {
+    "id": "r0068",
+    "productId": "p063",
+    "author": "Burak S.",
+    "rating": 4,
+    "title": "Beklentimi karşıladı",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-10-15T10:00:00"
+  },
+  {
+    "id": "r0069",
+    "productId": "p063",
+    "author": "Can T.",
+    "rating": 4,
+    "title": "Fiyatına göre çok iyi",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-08-17T10:00:00"
+  },
+  {
+    "id": "r0070",
+    "productId": "p064",
+    "author": "Gizem R.",
+    "rating": 5,
+    "title": "Performans harika",
+    "comment": "Kalite hissi çok iyi. Kutudan çıkar çıkmaz kullanıma hazırdı.",
+    "createdAt": "2026-10-13T10:00:00"
+  },
+  {
+    "id": "r0071",
+    "productId": "p064",
+    "author": "Zeynep A.",
+    "rating": 4,
+    "title": "Biraz pahalı ama değer",
+    "comment": "Paketleme özenliydi, ürün sorunsuz ulaştı. Teşekkürler.",
+    "createdAt": "2026-11-19T10:00:00"
+  },
+  {
+    "id": "r0072",
+    "productId": "p065",
+    "author": "Gizem R.",
+    "rating": 3,
+    "title": "Fiyatına göre çok iyi",
+    "comment": "Paketleme özenliydi, ürün sorunsuz ulaştı. Teşekkürler.",
+    "createdAt": "2026-10-20T10:00:00"
+  },
+  {
+    "id": "r0073",
+    "productId": "p065",
+    "author": "Elif Y.",
+    "rating": 5,
+    "title": "Kullanımı çok rahat",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-10-02T10:00:00"
+  },
+  {
+    "id": "r0074",
+    "productId": "p067",
+    "author": "Mehmet D.",
+    "rating": 4,
+    "title": "Biraz pahalı ama değer",
+    "comment": "Kalite hissi çok iyi. Kutudan çıkar çıkmaz kullanıma hazırdı.",
+    "createdAt": "2026-10-04T10:00:00"
+  },
+  {
+    "id": "r0075",
+    "productId": "p067",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "title": "Biraz pahalı ama değer",
+    "comment": "Tasarımı sade ve şık. Eksi yönü yok denecek kadar az.",
+    "createdAt": "2026-08-11T10:00:00"
+  },
+  {
+    "id": "r0076",
+    "productId": "p068",
+    "author": "Emre B.",
+    "rating": 3,
+    "title": "Beklentimi karşıladı",
+    "comment": "Kalite hissi çok iyi. Kutudan çıkar çıkmaz kullanıma hazırdı.",
+    "createdAt": "2026-09-17T10:00:00"
+  },
+  {
+    "id": "r0077",
+    "productId": "p068",
+    "author": "Gizem R.",
+    "rating": 4,
+    "title": "Beklentimi karşıladı",
+    "comment": "Fiyat performans açısından rakiplerine göre bir adım önde. Memnun kaldım.",
+    "createdAt": "2026-08-03T10:00:00"
+  },
+  {
+    "id": "r0078",
+    "productId": "p072",
+    "author": "Emre B.",
+    "rating": 4,
+    "title": "Performans harika",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-11-04T10:00:00"
+  },
+  {
+    "id": "r0079",
+    "productId": "p072",
+    "author": "Mehmet D.",
+    "rating": 3,
+    "title": "Kullanımı çok rahat",
+    "comment": "Fiyat performans açısından rakiplerine göre bir adım önde. Memnun kaldım.",
+    "createdAt": "2026-09-26T10:00:00"
+  },
+  {
+    "id": "r0080",
+    "productId": "p075",
+    "author": "Elif Y.",
+    "rating": 4,
+    "title": "Biraz pahalı ama değer",
+    "comment": "Paketleme özenliydi, ürün sorunsuz ulaştı. Teşekkürler.",
+    "createdAt": "2026-08-24T10:00:00"
+  },
+  {
+    "id": "r0081",
+    "productId": "p075",
+    "author": "Gizem R.",
+    "rating": 3,
+    "title": "Biraz pahalı ama değer",
+    "comment": "Fiyat performans açısından rakiplerine göre bir adım önde. Memnun kaldım.",
+    "createdAt": "2026-11-01T10:00:00"
+  },
+  {
+    "id": "r0082",
+    "productId": "p075",
+    "author": "Selin M.",
+    "rating": 4,
+    "title": "Performans harika",
+    "comment": "Tasarımı sade ve şık. Eksi yönü yok denecek kadar az.",
+    "createdAt": "2026-08-06T10:00:00"
+  },
+  {
+    "id": "r0083",
+    "productId": "p076",
+    "author": "Burak S.",
+    "rating": 3,
+    "title": "Hızlı kargo, sağlam paket",
+    "comment": "Kalite hissi çok iyi. Kutudan çıkar çıkmaz kullanıma hazırdı.",
+    "createdAt": "2026-08-12T10:00:00"
+  },
+  {
+    "id": "r0084",
+    "productId": "p077",
+    "author": "Deniz Ö.",
+    "rating": 5,
+    "title": "Tavsiye ederim",
+    "comment": "Kalite hissi çok iyi. Kutudan çıkar çıkmaz kullanıma hazırdı.",
+    "createdAt": "2026-09-07T10:00:00"
+  },
+  {
+    "id": "r0085",
+    "productId": "p077",
+    "author": "Elif Y.",
+    "rating": 5,
+    "title": "Fiyatına göre çok iyi",
+    "comment": "Tasarımı sade ve şık. Eksi yönü yok denecek kadar az.",
+    "createdAt": "2026-08-19T10:00:00"
+  },
+  {
+    "id": "r0086",
+    "productId": "p079",
+    "author": "Deniz Ö.",
+    "rating": 3,
+    "title": "Tavsiye ederim",
+    "comment": "Birkaç haftadır kullanıyorum, şimdiye kadar hiçbir sorun yaşamadım. Kurulum çok kolaydı.",
+    "createdAt": "2026-10-08T10:00:00"
+  },
+  {
+    "id": "r0087",
+    "productId": "p079",
+    "author": "Mehmet D.",
+    "rating": 5,
+    "title": "Performans harika",
+    "comment": "Kalite hissi çok iyi. Kutudan çıkar çıkmaz kullanıma hazırdı.",
+    "createdAt": "2026-11-19T10:00:00"
+  },
+  {
+    "id": "r0088",
+    "productId": "p080",
+    "author": "Burak S.",
+    "rating": 5,
+    "title": "Kullanımı çok rahat",
+    "comment": "Birkaç haftadır kullanıyorum, şimdiye kadar hiçbir sorun yaşamadım. Kurulum çok kolaydı.",
+    "createdAt": "2026-09-17T10:00:00"
+  },
+  {
+    "id": "r0089",
+    "productId": "p080",
+    "author": "Can T.",
+    "rating": 5,
+    "title": "Beklentimi karşıladı",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-10-22T10:00:00"
+  },
+  {
+    "id": "r0090",
+    "productId": "p081",
+    "author": "Burak S.",
+    "rating": 5,
+    "title": "Performans harika",
+    "comment": "Fiyat performans açısından rakiplerine göre bir adım önde. Memnun kaldım.",
+    "createdAt": "2026-08-17T10:00:00"
+  },
+  {
+    "id": "r0091",
+    "productId": "p082",
+    "author": "Elif Y.",
+    "rating": 4,
+    "title": "Fiyatına göre çok iyi",
+    "comment": "Tasarımı sade ve şık. Eksi yönü yok denecek kadar az.",
+    "createdAt": "2026-11-17T10:00:00"
+  },
+  {
+    "id": "r0092",
+    "productId": "p082",
+    "author": "Selin M.",
+    "rating": 4,
+    "title": "Fiyatına göre çok iyi",
+    "comment": "Kalite hissi çok iyi. Kutudan çıkar çıkmaz kullanıma hazırdı.",
+    "createdAt": "2026-10-22T10:00:00"
+  },
+  {
+    "id": "r0093",
+    "productId": "p082",
+    "author": "Burak S.",
+    "rating": 4,
+    "title": "Hızlı kargo, sağlam paket",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-08-22T10:00:00"
+  },
+  {
+    "id": "r0094",
+    "productId": "p092",
+    "author": "Zeynep A.",
+    "rating": 3,
+    "title": "Kullanımı çok rahat",
+    "comment": "Birkaç haftadır kullanıyorum, şimdiye kadar hiçbir sorun yaşamadım. Kurulum çok kolaydı.",
+    "createdAt": "2026-09-01T10:00:00"
+  },
+  {
+    "id": "r0095",
+    "productId": "p092",
+    "author": "Selin M.",
+    "rating": 5,
+    "title": "Beklentimi karşıladı",
+    "comment": "Paketleme özenliydi, ürün sorunsuz ulaştı. Teşekkürler.",
+    "createdAt": "2026-08-09T10:00:00"
+  },
+  {
+    "id": "r0096",
+    "productId": "p096",
+    "author": "Emre B.",
+    "rating": 5,
+    "title": "Hızlı kargo, sağlam paket",
+    "comment": "Tasarımı sade ve şık. Eksi yönü yok denecek kadar az.",
+    "createdAt": "2026-10-12T10:00:00"
+  },
+  {
+    "id": "r0097",
+    "productId": "p096",
+    "author": "Burak S.",
+    "rating": 5,
+    "title": "Hızlı kargo, sağlam paket",
+    "comment": "Kalite hissi çok iyi. Kutudan çıkar çıkmaz kullanıma hazırdı.",
+    "createdAt": "2026-08-23T10:00:00"
+  },
+  {
+    "id": "r0098",
+    "productId": "p098",
+    "author": "Deniz Ö.",
+    "rating": 3,
+    "title": "Hızlı kargo, sağlam paket",
+    "comment": "Kalite hissi çok iyi. Kutudan çıkar çıkmaz kullanıma hazırdı.",
+    "createdAt": "2026-09-21T10:00:00"
+  },
+  {
+    "id": "r0099",
+    "productId": "p099",
+    "author": "Elif Y.",
+    "rating": 4,
+    "title": "Hızlı kargo, sağlam paket",
+    "comment": "Fiyat performans açısından rakiplerine göre bir adım önde. Memnun kaldım.",
+    "createdAt": "2026-10-24T10:00:00"
+  },
+  {
+    "id": "r0100",
+    "productId": "p100",
+    "author": "Burak S.",
+    "rating": 3,
+    "title": "Kullanımı çok rahat",
+    "comment": "Paketleme özenliydi, ürün sorunsuz ulaştı. Teşekkürler.",
+    "createdAt": "2026-11-23T10:00:00"
+  },
+  {
+    "id": "r0101",
+    "productId": "p102",
+    "author": "Emre B.",
+    "rating": 4,
+    "title": "Fiyatına göre çok iyi",
+    "comment": "Fiyat performans açısından rakiplerine göre bir adım önde. Memnun kaldım.",
+    "createdAt": "2026-11-02T10:00:00"
+  },
+  {
+    "id": "r0102",
+    "productId": "p103",
+    "author": "Can T.",
+    "rating": 5,
+    "title": "Beklentimi karşıladı",
+    "comment": "Tasarımı sade ve şık. Eksi yönü yok denecek kadar az.",
+    "createdAt": "2026-10-17T10:00:00"
+  },
+  {
+    "id": "r0103",
+    "productId": "p103",
+    "author": "Burak S.",
+    "rating": 4,
+    "title": "Performans harika",
+    "comment": "Tasarımı sade ve şık. Eksi yönü yok denecek kadar az.",
+    "createdAt": "2026-08-03T10:00:00"
+  },
+  {
+    "id": "r0104",
+    "productId": "p103",
+    "author": "Ayşe K.",
+    "rating": 4,
+    "title": "Performans harika",
+    "comment": "Paketleme özenliydi, ürün sorunsuz ulaştı. Teşekkürler.",
+    "createdAt": "2026-08-08T10:00:00"
+  },
+  {
+    "id": "r0105",
+    "productId": "p104",
+    "author": "Deniz Ö.",
+    "rating": 4,
+    "title": "Tavsiye ederim",
+    "comment": "Günlük işlerimde ve biraz da oyunda kullanıyorum, hiç zorlanmıyor.",
+    "createdAt": "2026-08-12T10:00:00"
+  },
+  {
+    "id": "r0106",
+    "productId": "p104",
+    "author": "Deniz Ö.",
+    "rating": 4,
+    "title": "Tavsiye ederim",
+    "comment": "Paketleme özenliydi, ürün sorunsuz ulaştı. Teşekkürler.",
+    "createdAt": "2026-08-12T10:00:00"
+  },
+  {
+    "id": "r0107",
+    "productId": "p104",
+    "author": "Zeynep A.",
+    "rating": 5,
+    "title": "Hızlı kargo, sağlam paket",
+    "comment": "Kalite hissi çok iyi. Kutudan çıkar çıkmaz kullanıma hazırdı.",
+    "createdAt": "2026-09-24T10:00:00"
+  }
+]

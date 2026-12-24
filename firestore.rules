@@ -1,0 +1,31 @@
+rules_version = '2';
+
+// Kullanıcı yalnızca kendi verisine erişebilir.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // belge kimliği = uid olan koleksiyonlar
+    match /{col}/{uid} {
+      allow read, write: if (col == 'users' || col == 'carts' || col == 'favorites')
+                         && request.auth != null && request.auth.uid == uid;
+    }
+
+    // uid alanı taşıyan koleksiyonlar
+    match /orders/{id} {
+      allow read: if request.auth != null && resource.data.uid == request.auth.uid;
+      allow create: if request.auth != null && request.resource.data.uid == request.auth.uid;
+      allow update, delete: if request.auth != null && resource.data.uid == request.auth.uid;
+    }
+    match /addresses/{id} {
+      allow read: if request.auth != null && resource.data.uid == request.auth.uid;
+      allow create: if request.auth != null && request.resource.data.uid == request.auth.uid;
+      allow update, delete: if request.auth != null && resource.data.uid == request.auth.uid;
+    }
+    // yorumlar herkese açık okunur, yalnızca sahibi yazar
+    match /reviews/{id} {
+      allow read: if true;
+      allow create: if request.auth != null && request.resource.data.uid == request.auth.uid;
+      allow update, delete: if request.auth != null && resource.data.uid == request.auth.uid;
+    }
+  }
+}

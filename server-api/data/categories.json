@@ -1,0 +1,82 @@
+[
+  {
+    "id": "c01",
+    "slug": "dizustu-bilgisayarlar",
+    "name": "Dizüstü Bilgisayarlar",
+    "icon": "laptop",
+    "description": "İş, okul ve yaratıcı çalışmalar için ince ve hafif dizüstü bilgisayarlar.",
+    "hue": 200
+  },
+  {
+    "id": "c02",
+    "slug": "oyun-bilgisayarlari",
+    "name": "Oyun Bilgisayarları",
+    "icon": "gamepad",
+    "description": "Yüksek yenileme hızlı ekranlar ve güçlü ekran kartlarıyla oyun dizüstüleri.",
+    "hue": 355
+  },
+  {
+    "id": "c03",
+    "slug": "masaustu-bilgisayarlar",
+    "name": "Masaüstü Bilgisayarlar",
+    "icon": "cpu",
+    "description": "Kule, mini ve hepsi bir arada masaüstü sistemler.",
+    "hue": 260
+  },
+  {
+    "id": "c04",
+    "slug": "monitorler",
+    "name": "Monitörler",
+    "icon": "monitor",
+    "description": "Ofis, tasarım ve oyun için geniş monitör seçenekleri.",
+    "hue": 170
+  },
+  {
+    "id": "c05",
+    "slug": "ekran-kartlari",
+    "name": "Ekran Kartları",
+    "icon": "zap",
+    "description": "Oyun ve içerik üretimi için yüksek performanslı grafik kartları.",
+    "hue": 30
+  },
+  {
+    "id": "c06",
+    "slug": "anakartlar",
+    "name": "Anakartlar",
+    "icon": "server",
+    "description": "Yeni nesil platformlarla uyumlu anakartlar.",
+    "hue": 140
+  },
+  {
+    "id": "c07",
+    "slug": "ag-urunleri",
+    "name": "Ağ Ürünleri",
+    "icon": "wifi",
+    "description": "Yönlendirici, mesh sistemler ve ağ anahtarları.",
+    "hue": 215
+  },
+  {
+    "id": "c08",
+    "slug": "akilli-telefonlar",
+    "name": "Akıllı Telefonlar",
+    "icon": "smartphone",
+    "description": "5G destekli, uzun pil ömürlü akıllı telefonlar.",
+    "hue": 310
+  },
+  {
+    "id": "c09",
+    "slug": "klavye-mouse",
+    "name": "Klavye & Mouse",
+    "icon": "mouse",
+    "description": "Mekanik klavyeler, oyuncu mouse’ları ve çevre birimleri.",
+    "hue": 45
+  },
+  {
+    "id": "c10",
+    "slug": "kulaklik-ses",
+    "name": "Kulaklık & Ses",
+    "icon": "headphones",
+    "description": "Kablosuz kulaklıklar, hoparlörler ve soundbar’lar.",
+    "hue": 190
+  }
+]
